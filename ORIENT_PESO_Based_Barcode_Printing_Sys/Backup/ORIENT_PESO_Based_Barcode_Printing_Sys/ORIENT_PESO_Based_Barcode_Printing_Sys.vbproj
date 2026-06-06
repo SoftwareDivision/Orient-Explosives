@@ -1,0 +1,946 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="3.5" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>9.0.21022</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{38470DFF-25BD-412F-8DA0-21B426D6914C}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <StartupObject>ORIENT_PESO_Based_Barcode_Printing_Sys.My.MyApplication</StartupObject>
+    <RootNamespace>ORIENT_PESO_Based_Barcode_Printing_Sys</RootNamespace>
+    <AssemblyName>ORIENT_PESO_Based_Barcode_Printing_Sys</AssemblyName>
+    <FileAlignment>512</FileAlignment>
+    <MyType>WindowsForms</MyType>
+    <TargetFrameworkVersion>v3.5</TargetFrameworkVersion>
+    <OptionExplicit>On</OptionExplicit>
+    <OptionCompare>Binary</OptionCompare>
+    <OptionStrict>Off</OptionStrict>
+    <OptionInfer>On</OptionInfer>
+    <PublishUrl>publish\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+    <ApplicationIcon>exp_I9H_icon.ico</ApplicationIcon>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DocumentationFile>ORIENT_PESO_Based_Barcode_Printing_Sys.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DocumentationFile>ORIENT_PESO_Based_Barcode_Printing_Sys.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|x64' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>bin\x64\Debug\</OutputPath>
+    <DocumentationFile>ORIENT_PESO_Based_Barcode_Printing_Sys.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x64</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|x64' ">
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>bin\x64\Release\</OutputPath>
+    <DocumentationFile>ORIENT_PESO_Based_Barcode_Printing_Sys.xml</DocumentationFile>
+    <Optimize>true</Optimize>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>x64</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|x86' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>bin\x86\Debug\</OutputPath>
+    <DocumentationFile>ORIENT_PESO_Based_Barcode_Printing_Sys.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|x86' ">
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>bin\x86\Release\</OutputPath>
+    <DocumentationFile>ORIENT_PESO_Based_Barcode_Printing_Sys.xml</DocumentationFile>
+    <Optimize>true</Optimize>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="ClosedXML, Version=0.69.1.0, Culture=neutral, PublicKeyToken=fd1eb21b62ae805b, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>C:\Users\admin\Downloads\SQLServer_Export_Excel\Bin\ClosedXML.dll</HintPath>
+    </Reference>
+    <Reference Include="DocumentFormat.OpenXml, Version=2.0.5022.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>C:\Users\admin\Downloads\SQLServer_Export_Excel\Bin\DocumentFormat.OpenXml.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Office.Interop.Excel, Version=12.0.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c" />
+    <Reference Include="Microsoft.ReportViewer.Common, Version=9.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL" />
+    <Reference Include="Microsoft.ReportViewer.WinForms, Version=9.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL" />
+    <Reference Include="Microsoft.VisualBasic.PowerPacks, Version=9.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+    <Reference Include="OpenNETCF.Desktop.Communication, Version=2.9.2244.24857, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\SHANKAR EXPLOSIVES\OpenNETCF.Desktop.Communication.dll</HintPath>
+    </Reference>
+    <Reference Include="RAPI2, Version=2.0.1.28313, Culture=neutral, PublicKeyToken=88b5324cd51dc3c4, processorArchitecture=MSIL" />
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Data.SqlServerCe, Version=3.5.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Design" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Core">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Xml.Linq">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data.DataSetExtensions">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Import Include="Microsoft.VisualBasic" />
+    <Import Include="System" />
+    <Import Include="System.Collections" />
+    <Import Include="System.Collections.Generic" />
+    <Import Include="System.Data" />
+    <Import Include="System.Drawing" />
+    <Import Include="System.Diagnostics" />
+    <Import Include="System.Windows.Forms" />
+    <Import Include="System.Linq" />
+    <Import Include="System.Xml.Linq" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="frmEmuOnlinePrinting.Designer.vb">
+      <DependentUpon>frmEmuOnlinePrinting.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmEmuOnlinePrinting.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DataSet1.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSet1.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="frmAddUser.Designer.vb">
+      <DependentUpon>frmAddUser.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmAddUser.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmBoxDeletion.Designer.vb">
+      <DependentUpon>frmBoxDeletion.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmBoxDeletion.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmBrandMaster.Designer.vb">
+      <DependentUpon>frmBrandMaster.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmBrandMaster.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmCountryMaster.Designer.vb">
+      <DependentUpon>frmCountryMaster.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmCountryMaster.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmCustomerMaster.Designer.vb">
+      <DependentUpon>frmCustomerMaster.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmCustomerMaster.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmDesignationMaster.Designer.vb">
+      <DependentUpon>frmDesignationMaster.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmDesignationMaster.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmDispatchReportUtility.Designer.vb">
+      <DependentUpon>frmDispatchReportUtility.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmDispatchReportUtility.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmDownload_DispatchData.Designer.vb">
+      <DependentUpon>frmDownload_DispatchData.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmDownload_DispatchData.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmDownload_ProdDataFromHHT.Designer.vb">
+      <DependentUpon>frmDownload_ProdDataFromHHT.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmDownload_ProdDataFromHHT.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmDwnldPhysicalStockData.Designer.vb">
+      <DependentUpon>frmDwnldPhysicalStockData.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmDwnldPhysicalStockData.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmL1BarcodeGeneration.Designer.vb">
+      <DependentUpon>frmL1BarcodeGeneration.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmL1BarcodeGeneration.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmL1DeletionReportUtility.Designer.vb">
+      <DependentUpon>frmL1DeletionReportUtility.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmL1DeletionReportUtility.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmL1ReprintReportUtility.Designer.vb">
+      <DependentUpon>frmL1ReprintReportUtility.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmL1ReprintReportUtility.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmLoginForm.Designer.vb">
+      <DependentUpon>frmLoginForm.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmLoginForm.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmMachineCodeMaster.Designer.vb">
+      <DependentUpon>frmMachineCodeMaster.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmMachineCodeMaster.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmMagazineAllottmentDPT.Designer.vb">
+      <DependentUpon>frmMagazineAllottmentDPT.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmMagazineAllottmentDPT.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmMagazineMaster.Designer.vb">
+      <DependentUpon>frmMagazineMaster.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmMagazineMaster.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmManual_MAG_Allot.Designer.vb">
+      <DependentUpon>frmManual_MAG_Allot.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmManual_MAG_Allot.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmMFGLocationMaster.Designer.vb">
+      <DependentUpon>frmMFGLocationMaster.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmMFGLocationMaster.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmMFGMaster.Designer.vb">
+      <DependentUpon>frmMFGMaster.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmMFGMaster.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmPDTFSReportUtility.Designer.vb">
+      <DependentUpon>frmPDTFSReportUtility.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmPDTFSReportUtility.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmPhyStkTFStoSys.Designer.vb">
+      <DependentUpon>frmPhyStkTFStoSys.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmPhyStkTFStoSys.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmPlantMaster.Designer.vb">
+      <DependentUpon>frmPlantMaster.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmPlantMaster.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmPrintReport.Designer.vb">
+      <DependentUpon>frmPrintReport.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmPrintReport.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmProductionReportUtility.Designer.vb">
+      <DependentUpon>frmProductionReportUtility.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmProductionReportUtility.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmProductMaster.Designer.vb">
+      <DependentUpon>frmProductMaster.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmProductMaster.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmRE11FileGeneration.Designer.vb">
+      <DependentUpon>frmRE11FileGeneration.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmRE11FileGeneration.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmRE11ReportUtility.Designer.vb">
+      <DependentUpon>frmRE11ReportUtility.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmRE11ReportUtility.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmRE11SDFGeneration.Designer.vb">
+      <DependentUpon>frmRE11SDFGeneration.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmRE11SDFGeneration.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmRE12FileGeneration.Designer.vb">
+      <DependentUpon>frmRE12FileGeneration.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmRE12FileGeneration.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmRE2FileGeneration.Designer.vb">
+      <DependentUpon>frmRE2FileGeneration.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmRE2FileGeneration.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmRegenerateRE12.Designer.vb">
+      <DependentUpon>frmRegenerateRE12.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmRegenerateRE12.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmRegenerateRE2.Designer.vb">
+      <DependentUpon>frmRegenerateRE2.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmRegenerateRE2.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmReprintL1Barcode.Designer.vb">
+      <DependentUpon>frmReprintL1Barcode.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmReprintL1Barcode.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmReprintL2barcode.Designer.vb">
+      <DependentUpon>frmReprintL2barcode.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmReprintL2barcode.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmReprintL3Barcode.Designer.vb">
+      <DependentUpon>frmReprintL3Barcode.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmReprintL3Barcode.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmServer_Download.Designer.vb">
+      <DependentUpon>FrmServer_Download.vb</DependentUpon>
+    </Compile>
+    <Compile Include="FrmServer_Download.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmShiftManager.Designer.vb">
+      <DependentUpon>frmShiftManager.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmShiftManager.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmShiftMaster.Designer.vb">
+      <DependentUpon>frmShiftMaster.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmShiftMaster.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmSlurryOnlinePrinting.Designer.vb">
+      <DependentUpon>frmSlurryOnlinePrinting.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmSlurryOnlinePrinting.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmSrchDispatchStatus.Designer.vb">
+      <DependentUpon>frmSrchDispatchStatus.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmSrchDispatchStatus.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmSrchMagzineStock.Designer.vb">
+      <DependentUpon>frmSrchMagzineStock.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmSrchMagzineStock.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmSrchPhysicalStock.Designer.vb">
+      <DependentUpon>frmSrchPhysicalStock.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmSrchPhysicalStock.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmSrchProductionDetails.Designer.vb">
+      <DependentUpon>frmSrchProductionDetails.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmSrchProductionDetails.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmSrchTraceBarcodeDetails.Designer.vb">
+      <DependentUpon>frmSrchTraceBarcodeDetails.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmSrchTraceBarcodeDetails.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmStateMaster.Designer.vb">
+      <DependentUpon>frmStateMaster.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmStateMaster.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmStorageReportUtility.Designer.vb">
+      <DependentUpon>frmStorageReportUtility.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmStorageReportUtility.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmSyncToServer.Designer.vb">
+      <DependentUpon>FrmSyncToServer.vb</DependentUpon>
+    </Compile>
+    <Compile Include="FrmSyncToServer.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmSync_Plant.Designer.vb">
+      <DependentUpon>frmSync_Plant.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmSync_Plant.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmSync_Server.Designer.vb">
+      <DependentUpon>frmSync_Server.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmSync_Server.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmTransportMaster.Designer.vb">
+      <DependentUpon>frmTransportMaster.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmTransportMaster.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmULDDwnldfromHHT.Designer.vb">
+      <DependentUpon>frmULDDwnldfromHHT.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmULDDwnldfromHHT.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmUploadRE11toHHT.Designer.vb">
+      <DependentUpon>frmUploadRE11toHHT.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmUploadRE11toHHT.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmupload_client.Designer.vb">
+      <DependentUpon>frmupload_client.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmupload_client.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MDI.Designer.vb">
+      <DependentUpon>MDI.vb</DependentUpon>
+    </Compile>
+    <Compile Include="MDI.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="My Project\AssemblyInfo.vb" />
+    <Compile Include="My Project\Application.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Application.myapp</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Resources.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Settings.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="frmEmuOnlinePrinting.resx">
+      <DependentUpon>frmEmuOnlinePrinting.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmAddUser.resx">
+      <DependentUpon>frmAddUser.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmBoxDeletion.resx">
+      <DependentUpon>frmBoxDeletion.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmBrandMaster.resx">
+      <DependentUpon>frmBrandMaster.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmCountryMaster.resx">
+      <DependentUpon>frmCountryMaster.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmCustomerMaster.resx">
+      <DependentUpon>frmCustomerMaster.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmDesignationMaster.resx">
+      <DependentUpon>frmDesignationMaster.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmDispatchReportUtility.resx">
+      <DependentUpon>frmDispatchReportUtility.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmDownload_DispatchData.resx">
+      <DependentUpon>frmDownload_DispatchData.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmDownload_ProdDataFromHHT.resx">
+      <DependentUpon>frmDownload_ProdDataFromHHT.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmDwnldPhysicalStockData.resx">
+      <DependentUpon>frmDwnldPhysicalStockData.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmL1BarcodeGeneration.resx">
+      <DependentUpon>frmL1BarcodeGeneration.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmL1DeletionReportUtility.resx">
+      <DependentUpon>frmL1DeletionReportUtility.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmL1ReprintReportUtility.resx">
+      <DependentUpon>frmL1ReprintReportUtility.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmLoginForm.resx">
+      <DependentUpon>frmLoginForm.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmMachineCodeMaster.resx">
+      <DependentUpon>frmMachineCodeMaster.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmMagazineAllottmentDPT.resx">
+      <DependentUpon>frmMagazineAllottmentDPT.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmMagazineMaster.resx">
+      <DependentUpon>frmMagazineMaster.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmManual_MAG_Allot.resx">
+      <DependentUpon>frmManual_MAG_Allot.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmMFGLocationMaster.resx">
+      <DependentUpon>frmMFGLocationMaster.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmMFGMaster.resx">
+      <DependentUpon>frmMFGMaster.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmPDTFSReportUtility.resx">
+      <DependentUpon>frmPDTFSReportUtility.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmPhyStkTFStoSys.resx">
+      <DependentUpon>frmPhyStkTFStoSys.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmPlantMaster.resx">
+      <DependentUpon>frmPlantMaster.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmPrintReport.resx">
+      <DependentUpon>frmPrintReport.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmProductionReportUtility.resx">
+      <DependentUpon>frmProductionReportUtility.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmProductMaster.resx">
+      <DependentUpon>frmProductMaster.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmRE11FileGeneration.resx">
+      <DependentUpon>frmRE11FileGeneration.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmRE11ReportUtility.resx">
+      <DependentUpon>frmRE11ReportUtility.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmRE11SDFGeneration.resx">
+      <DependentUpon>frmRE11SDFGeneration.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmRE12FileGeneration.resx">
+      <DependentUpon>frmRE12FileGeneration.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmRE2FileGeneration.resx">
+      <DependentUpon>frmRE2FileGeneration.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmRegenerateRE12.resx">
+      <DependentUpon>frmRegenerateRE12.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmRegenerateRE2.resx">
+      <DependentUpon>frmRegenerateRE2.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmReprintL1Barcode.resx">
+      <DependentUpon>frmReprintL1Barcode.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmReprintL2barcode.resx">
+      <DependentUpon>frmReprintL2barcode.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmReprintL3Barcode.resx">
+      <DependentUpon>frmReprintL3Barcode.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmServer_Download.resx">
+      <DependentUpon>FrmServer_Download.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmShiftManager.resx">
+      <DependentUpon>frmShiftManager.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmShiftMaster.resx">
+      <DependentUpon>frmShiftMaster.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmSlurryOnlinePrinting.resx">
+      <DependentUpon>frmSlurryOnlinePrinting.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmSrchDispatchStatus.resx">
+      <DependentUpon>frmSrchDispatchStatus.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmSrchMagzineStock.resx">
+      <DependentUpon>frmSrchMagzineStock.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmSrchPhysicalStock.resx">
+      <DependentUpon>frmSrchPhysicalStock.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmSrchProductionDetails.resx">
+      <DependentUpon>frmSrchProductionDetails.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmSrchTraceBarcodeDetails.resx">
+      <DependentUpon>frmSrchTraceBarcodeDetails.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmStateMaster.resx">
+      <DependentUpon>frmStateMaster.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmStorageReportUtility.resx">
+      <DependentUpon>frmStorageReportUtility.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmSyncToServer.resx">
+      <DependentUpon>FrmSyncToServer.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmSync_Plant.resx">
+      <DependentUpon>frmSync_Plant.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmSync_Server.resx">
+      <DependentUpon>frmSync_Server.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmTransportMaster.resx">
+      <DependentUpon>frmTransportMaster.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmULDDwnldfromHHT.resx">
+      <DependentUpon>frmULDDwnldfromHHT.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmUploadRE11toHHT.resx">
+      <DependentUpon>frmUploadRE11toHHT.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmupload_client.resx">
+      <DependentUpon>frmupload_client.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MDI.resx">
+      <DependentUpon>MDI.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="My Project\Resources.resx">
+      <Generator>VbMyResourcesResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.vb</LastGenOutput>
+      <CustomToolNamespace>My.Resources</CustomToolNamespace>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="rptDispatchDetailedReport.rdlc" />
+    <EmbeddedResource Include="rptDispatchSummaryReport.rdlc" />
+    <EmbeddedResource Include="rptL1DeletionReport.rdlc" />
+    <EmbeddedResource Include="rptL1DeletionSummary.rdlc" />
+    <EmbeddedResource Include="rptL1ReprintReport.rdlc" />
+    <EmbeddedResource Include="rptL1ReprintSummaryReport.rdlc" />
+    <EmbeddedResource Include="rptMagzineDetailedReport.rdlc" />
+    <EmbeddedResource Include="rptMagzineSummaryReport.rdlc" />
+    <EmbeddedResource Include="rptProductionReport.rdlc" />
+    <EmbeddedResource Include="rptProductionSummary.rdlc" />
+    <EmbeddedResource Include="rptProductionTFSReport.rdlc" />
+    <EmbeddedResource Include="rptPTFSSummaryReport.rdlc" />
+    <EmbeddedResource Include="rptRE11Report.rdlc" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config" />
+    <None Include="DataSet1.xsc">
+      <DependentUpon>DataSet1.xsd</DependentUpon>
+    </None>
+    <None Include="DataSet1.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSet1.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="DataSet1.xss">
+      <DependentUpon>DataSet1.xsd</DependentUpon>
+    </None>
+    <None Include="My Project\Application.myapp">
+      <Generator>MyApplicationCodeGenerator</Generator>
+      <LastGenOutput>Application.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="My Project\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <CustomToolNamespace>My</CustomToolNamespace>
+      <LastGenOutput>Settings.Designer.vb</LastGenOutput>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.2.0">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 2.0 %28x86%29</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.0">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.0 %28x86%29</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Windows.Installer.3.1">
+      <Visible>False</Visible>
+      <ProductName>Windows Installer 3.1</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\admin.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\mst.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\oper1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\oper11.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\storage1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\d2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\srch11.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\admin1.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\rpt1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ADDUSER.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\udpM.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\delete.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\reset.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\clr.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\masterDt.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\srch1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\add.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\upd.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\excel.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\adl.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\removeL.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\updL.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\add1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\remM.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\reports.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\rpt.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\close.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ck3r.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\id.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\login1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\pwd.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\exp.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\oper.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\qr.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\d.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\file.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\addM.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\remM.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\stcokcheck1.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\CSV1.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\E1.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\CSV11.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\TXT.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\srch.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\storage.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\lout1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\exit.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="exp_I9H_icon.ico" />
+    <None Include="Resources\exp2.jpg" />
+    <None Include="Resources\dwl.png" />
+    <None Include="Resources\upload.png" />
+    <None Include="Resources\expl.jpg" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.VisualBasic.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

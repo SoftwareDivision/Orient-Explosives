@@ -1,0 +1,222 @@
+<xpml><page quantity='0' pitch='175.0 mm'></xpml>'Seagull:2.1:DP
+INPUT OFF
+VERBOFF
+INPUT ON
+SYSVAR(48) = 0
+ERROR 15,"FONT NOT FOUND"
+ERROR 18,"DISK FULL"
+ERROR 26,"PARAMETER TOO LARGE"
+ERROR 27,"PARAMETER TOO SMALL"
+ERROR 37,"CUTTER DEVICE NOT FOUND"
+ERROR 1003,"FIELD OUT OF LABEL"
+SYSVAR(35)=0
+OPEN "tmp:setup.sys" FOR OUTPUT AS #1
+PRINT#1,"Printing,Media,Print Area,Media Margin (X),0"
+PRINT#1,"Printing,Media,Clip Default,On"
+CLOSE #1
+SETUP "tmp:setup.sys"
+KILL "tmp:setup.sys"
+<xpml></page></xpml><xpml><page quantity='1' pitch='175.0 mm'></xpml>CLL
+OPTIMIZE "BATCH" ON
+PP31,1336:AN7
+NASC 8
+FT "CG Triumvirate Condensed Bold",12,0,99
+PT "Product Name"
+PP31,1256:FT "CG Triumvirate Condensed Bold",12,0,99
+PT "Size"
+PP31,1175:FT "CG Triumvirate Condensed Bold",12,0,99
+PT "Dt. of Mfg."
+PP31,1135:FT "CG Triumvirate Condensed Bold",12,0,99
+PT "Box No."
+PP31,1095:FT "CG Triumvirate Condensed Bold",12,0,99
+PT "No. of Units"
+PP31,1056:FT "CG Triumvirate Condensed Bold",12,0,99
+PT "Net Qty"
+PP31,1013:FT "CG Triumvirate Condensed Bold",12,0,99
+PT "Mfg./Plant Code"
+PP31,1215:FT "CG Triumvirate Condensed Bold",12,0,99
+PT "Size Code"
+PP31,974:FT "CG Triumvirate Condensed Bold",12,0,99
+PT "Class/Div./SD Cat"
+PP31,935:FT "CG Triumvirate Condensed Bold",12,0,99
+PT "UN.No./Class"
+PP12,877:AN1
+PL756,3
+PP566,1085:AN7
+BARSET "DATAMATRIX",1,1,8,160,0,6
+PB "<D001>"
+PP87,1384:FT "CG Triumvirate Condensed Bold",9,0,132
+PT "<D002>"
+PP321,1342:FT "CG Triumvirate Condensed Bold",14,0,99
+PT "<D003>"
+PP321,1252:FT "CG Triumvirate Condensed Bold",14,0,99
+PT "<D004>"
+PP321,1211:FT "CG Triumvirate Condensed Bold",14,0,99
+PT "<D005>"
+PP321,1172:FT "CG Triumvirate Condensed Bold",14,0,99
+PT "<D006>"
+PP321,1133:FT "CG Triumvirate Condensed Bold",14,0,99
+PT "<D007>"
+PP321,1093:FT "CG Triumvirate Condensed Bold",14,0,99
+PT "<D008>"
+PP321,1054:FT "CG Triumvirate Condensed Bold",14,0,99
+PT "<D009> <D010>"
+PP321,1012:FT "CG Triumvirate Condensed Bold",12,0,99
+PT "<D011>/<D012>"
+PP321,973:FT "CG Triumvirate Condensed Bold",12,0,99
+PT "<D013>/<D014>/<D015>"
+PP321,934:FT "CG Triumvirate Condensed Bold",12,0,99
+PT "<D016>"
+PP92,870:FT "CG Triumvirate Condensed Bold",12,0,99
+PT "<D017><D011>"
+PP185,878:FT "CG Triumvirate Condensed Bold",16,0,99
+PT "<D018>"
+PP463,870:FT "CG Triumvirate Condensed Bold",12,0,99
+PT "<D005><D012>"
+PP568,878:FT "CG Triumvirate Condensed Bold",16,0,99
+PT "<D007>"
+PP324,870:FT "CG Triumvirate Condensed Bold",12,0,99
+PT "<D020>"
+PP357,878:FT "CG Triumvirate Condensed Bold",16,0,99
+PT "<D019>"
+PP31,1293:FT "CG Triumvirate Condensed Bold",12,0,99
+PT "Brand Id."
+PP321,1293:FT "CG Triumvirate Condensed Bold",14,0,99
+PT "<D019>"
+PP275,1336:FT "CG Triumvirate Condensed Bold",12,0,99
+PT ":"
+PP277,1293:FT "CG Triumvirate Condensed Bold",12,0,99
+PT ":"
+PP277,1252:FT "CG Triumvirate Condensed Bold",12,0,99
+PT ":"
+PP277,932:FT "CG Triumvirate Condensed Bold",12,0,99
+PT ":"
+PP277,977:FT "CG Triumvirate Condensed Bold",12,0,99
+PT ":"
+PP277,1012:FT "CG Triumvirate Condensed Bold",12,0,99
+PT ":"
+PP277,1054:FT "CG Triumvirate Condensed Bold",12,0,99
+PT ":"
+PP277,1093:FT "CG Triumvirate Condensed Bold",12,0,99
+PT ":"
+PP277,1133:FT "CG Triumvirate Condensed Bold",12,0,99
+PT ":"
+PP277,1172:FT "CG Triumvirate Condensed Bold",12,0,99
+PT ":"
+PP277,1215:FT "CG Triumvirate Condensed Bold",12,0,99
+PT ":"
+PP511,1131:AN1
+PL248,3
+PP511,1132:DIR2
+PL244,3
+PP31,747:AN7
+DIR1
+FT "CG Triumvirate Condensed Bold",12,0,99
+PT "Product Name"
+PP31,667:FT "CG Triumvirate Condensed Bold",12,0,99
+PT "Size"
+PP31,587:FT "CG Triumvirate Condensed Bold",12,0,99
+PT "Dt. of Mfg."
+PP31,546:FT "CG Triumvirate Condensed Bold",12,0,99
+PT "Box No."
+PP31,506:FT "CG Triumvirate Condensed Bold",12,0,99
+PT "No. of Units"
+PP31,467:FT "CG Triumvirate Condensed Bold",12,0,99
+PT "Net Qty"
+PP31,424:FT "CG Triumvirate Condensed Bold",12,0,99
+PT "Mfg./Plant Code"
+PP31,627:FT "CG Triumvirate Condensed Bold",12,0,99
+PT "Size Code"
+PP31,385:FT "CG Triumvirate Condensed Bold",12,0,99
+PT "Class/Div./SD Cat"
+PP31,346:FT "CG Triumvirate Condensed Bold",12,0,99
+PT "UN.No./Class"
+PP12,288:AN1
+PL756,3
+PP566,496:AN7
+BARSET "DATAMATRIX",1,1,8,160,0,6
+PB "<D001>"
+PP87,790:FT "CG Triumvirate Condensed Bold",9,0,132
+PT "<D002>"
+PP321,753:FT "CG Triumvirate Condensed Bold",14,0,99
+PT "<D003>"
+PP321,663:FT "CG Triumvirate Condensed Bold",14,0,99
+PT "<D004>"
+PP321,622:FT "CG Triumvirate Condensed Bold",14,0,99
+PT "<D005>"
+PP321,583:FT "CG Triumvirate Condensed Bold",14,0,99
+PT "<D006>"
+PP321,544:FT "CG Triumvirate Condensed Bold",14,0,99
+PT "<D007>"
+PP321,505:FT "CG Triumvirate Condensed Bold",14,0,99
+PT "<D008>"
+PP321,465:FT "CG Triumvirate Condensed Bold",14,0,99
+PT "<D009> <D010>"
+PP321,423:FT "CG Triumvirate Condensed Bold",12,0,99
+PT "<D011>/<D012>"
+PP321,384:FT "CG Triumvirate Condensed Bold",12,0,99
+PT "<D013>/<D014>/<D015>"
+PP321,345:FT "CG Triumvirate Condensed Bold",12,0,99
+PT "<D016>"
+PP92,271:FT "CG Triumvirate Condensed Bold",12,0,99
+PT "<D017><D011>"
+PP185,279:FT "CG Triumvirate Condensed Bold",16,0,99
+PT "<D018>"
+PP463,271:FT "CG Triumvirate Condensed Bold",12,0,99
+PT "<D005><D012>"
+PP568,279:FT "CG Triumvirate Condensed Bold",16,0,99
+PT "<D007>"
+PP324,271:FT "CG Triumvirate Condensed Bold",12,0,99
+PT "<D020>"
+PP357,279:FT "CG Triumvirate Condensed Bold",16,0,99
+PT "<D019>"
+PP31,704:FT "CG Triumvirate Condensed Bold",12,0,99
+PT "Brand Id."
+PP321,704:FT "CG Triumvirate Condensed Bold",14,0,99
+PT "<D019>"
+PP275,747:FT "CG Triumvirate Condensed Bold",12,0,99
+PT ":"
+PP277,704:FT "CG Triumvirate Condensed Bold",12,0,99
+PT ":"
+PP277,663:FT "CG Triumvirate Condensed Bold",12,0,99
+PT ":"
+PP277,343:FT "CG Triumvirate Condensed Bold",12,0,99
+PT ":"
+PP277,388:FT "CG Triumvirate Condensed Bold",12,0,99
+PT ":"
+PP277,423:FT "CG Triumvirate Condensed Bold",12,0,99
+PT ":"
+PP277,465:FT "CG Triumvirate Condensed Bold",12,0,99
+PT ":"
+PP277,505:FT "CG Triumvirate Condensed Bold",12,0,99
+PT ":"
+PP277,544:FT "CG Triumvirate Condensed Bold",12,0,99
+PT ":"
+PP277,583:FT "CG Triumvirate Condensed Bold",12,0,99
+PT ":"
+PP277,627:FT "CG Triumvirate Condensed Bold",12,0,99
+PT ":"
+PP511,542:AN1
+PL248,3
+PP511,543:DIR2
+PL244,3
+PP31,180:AN7
+DIR1
+BARSET "DATAMATRIX",1,1,8,160,0,6
+PB "<D001>"
+PP222,127:FT "CG Triumvirate Condensed Bold",12,0,99
+PT "<D017><D011>"
+PP537,127:FT "CG Triumvirate Condensed Bold",12,0,99
+PT "<D005><D012>"
+PP432,127:FT "CG Triumvirate Condensed Bold",12,0,99
+PT "<D020>"
+PP314,130:FT "CG Triumvirate Condensed Bold",14,0,99
+PT "<D018>"
+PP452,130:FT "CG Triumvirate Condensed Bold",14,0,99
+PT "<D019>"
+PP634,130:FT "CG Triumvirate Condensed Bold",14,0,99
+PT "<D007>"
+LAYOUT RUN ""
+PF<D021>
+PRINT KEY OFF
+<xpml></page></xpml><xpml><end/></xpml>

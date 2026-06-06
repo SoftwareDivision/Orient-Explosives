@@ -1,0 +1,516 @@
+﻿<?xml version="1.0"?>
+<doc>
+<assembly>
+<name>
+ORIENT_PESO_Based_Barcode_Printing_Sys
+</name>
+</assembly>
+<members>
+<member name="T:ORIENT_PESO_Based_Barcode_Printing_Sys.My.Resources.Resources">
+<summary>
+  A strongly-typed resource class, for looking up localized strings, etc.
+</summary>
+</member>
+<member name="P:ORIENT_PESO_Based_Barcode_Printing_Sys.My.Resources.Resources.ResourceManager">
+<summary>
+  Returns the cached ResourceManager instance used by this class.
+</summary>
+</member>
+<member name="P:ORIENT_PESO_Based_Barcode_Printing_Sys.My.Resources.Resources.Culture">
+<summary>
+  Overrides the current thread's CurrentUICulture property for all
+  resource lookups using this strongly typed resource class.
+</summary>
+</member>
+<member name="P:ORIENT_PESO_Based_Barcode_Printing_Sys.My.Resources.Resources._exit">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ORIENT_PESO_Based_Barcode_Printing_Sys.My.Resources.Resources.add">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ORIENT_PESO_Based_Barcode_Printing_Sys.My.Resources.Resources.add1">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ORIENT_PESO_Based_Barcode_Printing_Sys.My.Resources.Resources.addM">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ORIENT_PESO_Based_Barcode_Printing_Sys.My.Resources.Resources.ADDUSER">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ORIENT_PESO_Based_Barcode_Printing_Sys.My.Resources.Resources.ADDUSER1">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ORIENT_PESO_Based_Barcode_Printing_Sys.My.Resources.Resources.adl">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ORIENT_PESO_Based_Barcode_Printing_Sys.My.Resources.Resources.admin">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ORIENT_PESO_Based_Barcode_Printing_Sys.My.Resources.Resources.admin1">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ORIENT_PESO_Based_Barcode_Printing_Sys.My.Resources.Resources.ck3r">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ORIENT_PESO_Based_Barcode_Printing_Sys.My.Resources.Resources.close">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ORIENT_PESO_Based_Barcode_Printing_Sys.My.Resources.Resources.clr">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ORIENT_PESO_Based_Barcode_Printing_Sys.My.Resources.Resources.CSV1">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ORIENT_PESO_Based_Barcode_Printing_Sys.My.Resources.Resources.CSV11">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ORIENT_PESO_Based_Barcode_Printing_Sys.My.Resources.Resources.d">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ORIENT_PESO_Based_Barcode_Printing_Sys.My.Resources.Resources.d2">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ORIENT_PESO_Based_Barcode_Printing_Sys.My.Resources.Resources.delete">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ORIENT_PESO_Based_Barcode_Printing_Sys.My.Resources.Resources.dwl">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ORIENT_PESO_Based_Barcode_Printing_Sys.My.Resources.Resources.E1">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ORIENT_PESO_Based_Barcode_Printing_Sys.My.Resources.Resources.excel">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ORIENT_PESO_Based_Barcode_Printing_Sys.My.Resources.Resources.exp">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ORIENT_PESO_Based_Barcode_Printing_Sys.My.Resources.Resources.exp2">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ORIENT_PESO_Based_Barcode_Printing_Sys.My.Resources.Resources.expl">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ORIENT_PESO_Based_Barcode_Printing_Sys.My.Resources.Resources.file">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ORIENT_PESO_Based_Barcode_Printing_Sys.My.Resources.Resources.id">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ORIENT_PESO_Based_Barcode_Printing_Sys.My.Resources.Resources.login1">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ORIENT_PESO_Based_Barcode_Printing_Sys.My.Resources.Resources.lout1">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ORIENT_PESO_Based_Barcode_Printing_Sys.My.Resources.Resources.masterDt">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ORIENT_PESO_Based_Barcode_Printing_Sys.My.Resources.Resources.mst">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ORIENT_PESO_Based_Barcode_Printing_Sys.My.Resources.Resources.oper">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ORIENT_PESO_Based_Barcode_Printing_Sys.My.Resources.Resources.oper1">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ORIENT_PESO_Based_Barcode_Printing_Sys.My.Resources.Resources.oper11">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ORIENT_PESO_Based_Barcode_Printing_Sys.My.Resources.Resources.pwd">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ORIENT_PESO_Based_Barcode_Printing_Sys.My.Resources.Resources.qr">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ORIENT_PESO_Based_Barcode_Printing_Sys.My.Resources.Resources.remM">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ORIENT_PESO_Based_Barcode_Printing_Sys.My.Resources.Resources.remM1">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ORIENT_PESO_Based_Barcode_Printing_Sys.My.Resources.Resources.removeL">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ORIENT_PESO_Based_Barcode_Printing_Sys.My.Resources.Resources.reports">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ORIENT_PESO_Based_Barcode_Printing_Sys.My.Resources.Resources.reset">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ORIENT_PESO_Based_Barcode_Printing_Sys.My.Resources.Resources.rpt">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ORIENT_PESO_Based_Barcode_Printing_Sys.My.Resources.Resources.rpt1">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ORIENT_PESO_Based_Barcode_Printing_Sys.My.Resources.Resources.srch">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ORIENT_PESO_Based_Barcode_Printing_Sys.My.Resources.Resources.srch1">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ORIENT_PESO_Based_Barcode_Printing_Sys.My.Resources.Resources.srch11">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ORIENT_PESO_Based_Barcode_Printing_Sys.My.Resources.Resources.stcokcheck1">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ORIENT_PESO_Based_Barcode_Printing_Sys.My.Resources.Resources.storage">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ORIENT_PESO_Based_Barcode_Printing_Sys.My.Resources.Resources.storage1">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ORIENT_PESO_Based_Barcode_Printing_Sys.My.Resources.Resources.TXT">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ORIENT_PESO_Based_Barcode_Printing_Sys.My.Resources.Resources.udpM">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ORIENT_PESO_Based_Barcode_Printing_Sys.My.Resources.Resources.upd">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ORIENT_PESO_Based_Barcode_Printing_Sys.My.Resources.Resources.updL">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ORIENT_PESO_Based_Barcode_Printing_Sys.My.Resources.Resources.upload">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="T:ORIENT_PESO_Based_Barcode_Printing_Sys.DataSet1">
+<summary>
+Represents a strongly typed in-memory cache of data.
+</summary>
+</member>
+<member name="T:ORIENT_PESO_Based_Barcode_Printing_Sys.DataSet1.L1BarcodeGenerationDataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:ORIENT_PESO_Based_Barcode_Printing_Sys.DataSet1.Magzine_Stock_DetailedDataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:ORIENT_PESO_Based_Barcode_Printing_Sys.DataSet1.Stock_SearchDataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:ORIENT_PESO_Based_Barcode_Printing_Sys.DataSet1.DispatchDETDataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:ORIENT_PESO_Based_Barcode_Printing_Sys.DataSet1.ReprintL1DataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:ORIENT_PESO_Based_Barcode_Printing_Sys.DataSet1.ProductionTFSDataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:ORIENT_PESO_Based_Barcode_Printing_Sys.DataSet1.RE11StatusDataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:ORIENT_PESO_Based_Barcode_Printing_Sys.DataSet1.DispatchSummaryDataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:ORIENT_PESO_Based_Barcode_Printing_Sys.DataSet1.ReprintSummaryDataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:ORIENT_PESO_Based_Barcode_Printing_Sys.DataSet1.PTFSSummaryDataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:ORIENT_PESO_Based_Barcode_Printing_Sys.DataSet1.ProductionSummaryDataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:ORIENT_PESO_Based_Barcode_Printing_Sys.DataSet1.L1DeletionDataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:ORIENT_PESO_Based_Barcode_Printing_Sys.DataSet1.L1DeletionSummaryDataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:ORIENT_PESO_Based_Barcode_Printing_Sys.DataSet1.L1BarcodeGenerationRow">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:ORIENT_PESO_Based_Barcode_Printing_Sys.DataSet1.Magzine_Stock_DetailedRow">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:ORIENT_PESO_Based_Barcode_Printing_Sys.DataSet1.Stock_SearchRow">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:ORIENT_PESO_Based_Barcode_Printing_Sys.DataSet1.DispatchDETRow">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:ORIENT_PESO_Based_Barcode_Printing_Sys.DataSet1.ReprintL1Row">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:ORIENT_PESO_Based_Barcode_Printing_Sys.DataSet1.ProductionTFSRow">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:ORIENT_PESO_Based_Barcode_Printing_Sys.DataSet1.RE11StatusRow">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:ORIENT_PESO_Based_Barcode_Printing_Sys.DataSet1.DispatchSummaryRow">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:ORIENT_PESO_Based_Barcode_Printing_Sys.DataSet1.ReprintSummaryRow">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:ORIENT_PESO_Based_Barcode_Printing_Sys.DataSet1.PTFSSummaryRow">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:ORIENT_PESO_Based_Barcode_Printing_Sys.DataSet1.ProductionSummaryRow">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:ORIENT_PESO_Based_Barcode_Printing_Sys.DataSet1.L1DeletionRow">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:ORIENT_PESO_Based_Barcode_Printing_Sys.DataSet1.L1DeletionSummaryRow">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:ORIENT_PESO_Based_Barcode_Printing_Sys.DataSet1.L1BarcodeGenerationRowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+<member name="T:ORIENT_PESO_Based_Barcode_Printing_Sys.DataSet1.Magzine_Stock_DetailedRowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+<member name="T:ORIENT_PESO_Based_Barcode_Printing_Sys.DataSet1.Stock_SearchRowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+<member name="T:ORIENT_PESO_Based_Barcode_Printing_Sys.DataSet1.DispatchDETRowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+<member name="T:ORIENT_PESO_Based_Barcode_Printing_Sys.DataSet1.ReprintL1RowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+<member name="T:ORIENT_PESO_Based_Barcode_Printing_Sys.DataSet1.ProductionTFSRowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+<member name="T:ORIENT_PESO_Based_Barcode_Printing_Sys.DataSet1.RE11StatusRowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+<member name="T:ORIENT_PESO_Based_Barcode_Printing_Sys.DataSet1.DispatchSummaryRowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+<member name="T:ORIENT_PESO_Based_Barcode_Printing_Sys.DataSet1.ReprintSummaryRowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+<member name="T:ORIENT_PESO_Based_Barcode_Printing_Sys.DataSet1.PTFSSummaryRowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+<member name="T:ORIENT_PESO_Based_Barcode_Printing_Sys.DataSet1.ProductionSummaryRowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+<member name="T:ORIENT_PESO_Based_Barcode_Printing_Sys.DataSet1.L1DeletionRowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+<member name="T:ORIENT_PESO_Based_Barcode_Printing_Sys.DataSet1.L1DeletionSummaryRowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+<member name="M:ORIENT_PESO_Based_Barcode_Printing_Sys.frmAMCUpdate.LoadCurrentAMC">
+ <summary>
+ Pulls the current date from the database and populates UI fields.
+ </summary>
+</member>
+<member name="M:ORIENT_PESO_Based_Barcode_Printing_Sys.frmAMCUpdate.btnUpdate_Click(System.Object,System.EventArgs)">
+ <summary>
+ Saves the newly selected date back to the database (handles both UPDATE and INSERT).
+ </summary>
+</member>
+<member name="M:ORIENT_PESO_Based_Barcode_Printing_Sys.MDI.InitializeAMCTable">
+ <summary>
+ Initializes the AMCSettings table and seeds a default date if it does not exist.
+ </summary>
+</member>
+<member name="M:ORIENT_PESO_Based_Barcode_Printing_Sys.MDI.GetAMCExpiryDate">
+ <summary>
+ Fetches the AMC Expiry date from the database, falling back to a default date if not set.
+ </summary>
+</member>
+<member name="M:ORIENT_PESO_Based_Barcode_Printing_Sys.MDI.submnuAMCExpiryUpdate_Click(System.Object,System.EventArgs)">
+ <summary>
+ Handler for Admin menu to open the AMC update dialog.
+ </summary>
+</member>
+<member name="T:ORIENT_PESO_Based_Barcode_Printing_Sys.MDI.PasswordInput">
+ <summary>
+ Helper utility class to show a dynamically built Password Input Dialog box.
+ </summary>
+</member>
+</members>
+</doc>

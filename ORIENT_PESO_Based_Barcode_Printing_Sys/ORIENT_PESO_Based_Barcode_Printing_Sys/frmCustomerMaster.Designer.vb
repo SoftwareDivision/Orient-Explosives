@@ -1,0 +1,1025 @@
+﻿<Global.Microsoft.VisualBasic.CompilerServices.DesignerGenerated()> _
+Partial Class frmCustomerMaster
+    Inherits System.Windows.Forms.Form
+
+    'Form overrides dispose to clean up the component list.
+    <System.Diagnostics.DebuggerNonUserCode()> _
+    Protected Overrides Sub Dispose(ByVal disposing As Boolean)
+        Try
+            If disposing AndAlso components IsNot Nothing Then
+                components.Dispose()
+            End If
+        Finally
+            MyBase.Dispose(disposing)
+        End Try
+    End Sub
+
+    'Required by the Windows Form Designer
+    Private components As System.ComponentModel.IContainer
+
+    'NOTE: The following procedure is required by the Windows Form Designer
+    'It can be modified using the Windows Form Designer.  
+    'Do not modify it using the code editor.
+    <System.Diagnostics.DebuggerStepThrough()> _
+    Private Sub InitializeComponent()
+        Dim DataGridViewCellStyle1 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle
+        Dim DataGridViewCellStyle2 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle
+        Dim DataGridViewCellStyle3 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle
+        Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(frmCustomerMaster))
+        Me.Label2 = New System.Windows.Forms.Label
+        Me.Panel1 = New System.Windows.Forms.Panel
+        Me.txtID = New System.Windows.Forms.TextBox
+        Me.Label4 = New System.Windows.Forms.Label
+        Me.txtcname = New System.Windows.Forms.TextBox
+        Me.Label1 = New System.Windows.Forms.Label
+        Me.GroupBox1 = New System.Windows.Forms.GroupBox
+        Me.btnclrM = New System.Windows.Forms.Button
+        Me.btnupdM = New System.Windows.Forms.Button
+        Me.dgvMemberdetails = New System.Windows.Forms.DataGridView
+        Me.Label9 = New System.Windows.Forms.Label
+        Me.Label8 = New System.Windows.Forms.Label
+        Me.Label7 = New System.Windows.Forms.Label
+        Me.txtmemconno = New System.Windows.Forms.TextBox
+        Me.Label29 = New System.Windows.Forms.Label
+        Me.Label20 = New System.Windows.Forms.Label
+        Me.txtmememail = New System.Windows.Forms.TextBox
+        Me.txtmemname = New System.Windows.Forms.TextBox
+        Me.GroupBox2 = New System.Windows.Forms.GroupBox
+        Me.cboTahsil = New System.Windows.Forms.ComboBox
+        Me.cboDistrict = New System.Windows.Forms.ComboBox
+        Me.cbocity = New System.Windows.Forms.ComboBox
+        Me.Label28 = New System.Windows.Forms.Label
+        Me.Label26 = New System.Windows.Forms.Label
+        Me.Label6 = New System.Windows.Forms.Label
+        Me.Label27 = New System.Windows.Forms.Label
+        Me.Label25 = New System.Windows.Forms.Label
+        Me.Label18 = New System.Windows.Forms.Label
+        Me.cbostate = New System.Windows.Forms.ComboBox
+        Me.rtxtaddr = New System.Windows.Forms.RichTextBox
+        Me.Label5 = New System.Windows.Forms.Label
+        Me.Label3 = New System.Windows.Forms.Label
+        Me.Label17 = New System.Windows.Forms.Label
+        Me.Label16 = New System.Windows.Forms.Label
+        Me.GroupBox3 = New System.Windows.Forms.GroupBox
+        Me.cbounit = New System.Windows.Forms.ComboBox
+        Me.dgvMagazineDetails = New System.Windows.Forms.DataGridView
+        Me.dtpvalidity = New System.Windows.Forms.DateTimePicker
+        Me.txtmagazine = New System.Windows.Forms.TextBox
+        Me.txtwt = New System.Windows.Forms.TextBox
+        Me.Label21 = New System.Windows.Forms.Label
+        Me.txtlicense = New System.Windows.Forms.TextBox
+        Me.Label14 = New System.Windows.Forms.Label
+        Me.Label12 = New System.Windows.Forms.Label
+        Me.Label13 = New System.Windows.Forms.Label
+        Me.Label11 = New System.Windows.Forms.Label
+        Me.Label10 = New System.Windows.Forms.Label
+        Me.Label24 = New System.Windows.Forms.Label
+        Me.Label23 = New System.Windows.Forms.Label
+        Me.Label22 = New System.Windows.Forms.Label
+        Me.GroupBox4 = New System.Windows.Forms.GroupBox
+        Me.dgvCustM = New System.Windows.Forms.DataGridView
+        Me.Label15 = New System.Windows.Forms.Label
+        Me.txtsrch = New System.Windows.Forms.TextBox
+        Me.Label19 = New System.Windows.Forms.Label
+        Me.sfdiag = New System.Windows.Forms.SaveFileDialog
+        Me.btnexcel = New System.Windows.Forms.Button
+        Me.btnclr = New System.Windows.Forms.Button
+        Me.btndelete = New System.Windows.Forms.Button
+        Me.btnupdate = New System.Windows.Forms.Button
+        Me.btnadd = New System.Windows.Forms.Button
+        Me.pbsrch = New System.Windows.Forms.PictureBox
+        Me.btnclrL = New System.Windows.Forms.Button
+        Me.btnremL = New System.Windows.Forms.Button
+        Me.btnupdL = New System.Windows.Forms.Button
+        Me.btnaddL = New System.Windows.Forms.Button
+        Me.btnaddState = New System.Windows.Forms.Button
+        Me.btnremM = New System.Windows.Forms.Button
+        Me.btnaddM = New System.Windows.Forms.Button
+        Me.PictureBox1 = New System.Windows.Forms.PictureBox
+        Me.Panel1.SuspendLayout()
+        Me.GroupBox1.SuspendLayout()
+        CType(Me.dgvMemberdetails, System.ComponentModel.ISupportInitialize).BeginInit()
+        Me.GroupBox2.SuspendLayout()
+        Me.GroupBox3.SuspendLayout()
+        CType(Me.dgvMagazineDetails, System.ComponentModel.ISupportInitialize).BeginInit()
+        Me.GroupBox4.SuspendLayout()
+        CType(Me.dgvCustM, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Me.pbsrch, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Me.PictureBox1, System.ComponentModel.ISupportInitialize).BeginInit()
+        Me.SuspendLayout()
+        '
+        'Label2
+        '
+        Me.Label2.AutoSize = True
+        Me.Label2.Font = New System.Drawing.Font("Tahoma", 12.0!, CType((System.Drawing.FontStyle.Bold Or System.Drawing.FontStyle.Underline), System.Drawing.FontStyle), System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label2.Location = New System.Drawing.Point(45, 14)
+        Me.Label2.Name = "Label2"
+        Me.Label2.Size = New System.Drawing.Size(177, 19)
+        Me.Label2.TabIndex = 1
+        Me.Label2.Text = "CUSTOMER-MASTER"
+        '
+        'Panel1
+        '
+        Me.Panel1.BackColor = System.Drawing.Color.WhiteSmoke
+        Me.Panel1.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
+        Me.Panel1.Controls.Add(Me.Label2)
+        Me.Panel1.Controls.Add(Me.PictureBox1)
+        Me.Panel1.Location = New System.Drawing.Point(-2, -2)
+        Me.Panel1.Name = "Panel1"
+        Me.Panel1.Size = New System.Drawing.Size(1038, 48)
+        Me.Panel1.TabIndex = 5
+        '
+        'txtID
+        '
+        Me.txtID.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
+        Me.txtID.Font = New System.Drawing.Font("Tahoma", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.txtID.Location = New System.Drawing.Point(96, 50)
+        Me.txtID.Name = "txtID"
+        Me.txtID.ReadOnly = True
+        Me.txtID.Size = New System.Drawing.Size(64, 23)
+        Me.txtID.TabIndex = 7
+        '
+        'Label4
+        '
+        Me.Label4.AutoSize = True
+        Me.Label4.Font = New System.Drawing.Font("Tahoma", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label4.Location = New System.Drawing.Point(3, 54)
+        Me.Label4.Name = "Label4"
+        Me.Label4.Size = New System.Drawing.Size(93, 16)
+        Me.Label4.TabIndex = 6
+        Me.Label4.Text = "Customer ID:"
+        '
+        'txtcname
+        '
+        Me.txtcname.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
+        Me.txtcname.Font = New System.Drawing.Font("Tahoma", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.txtcname.Location = New System.Drawing.Point(402, 50)
+        Me.txtcname.Name = "txtcname"
+        Me.txtcname.Size = New System.Drawing.Size(611, 23)
+        Me.txtcname.TabIndex = 1
+        '
+        'Label1
+        '
+        Me.Label1.AutoSize = True
+        Me.Label1.Font = New System.Drawing.Font("Tahoma", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label1.Location = New System.Drawing.Point(172, 54)
+        Me.Label1.Name = "Label1"
+        Me.Label1.Size = New System.Drawing.Size(215, 16)
+        Me.Label1.TabIndex = 8
+        Me.Label1.Text = "Company/Firm/Customer Name:"
+        '
+        'GroupBox1
+        '
+        Me.GroupBox1.Controls.Add(Me.btnclrM)
+        Me.GroupBox1.Controls.Add(Me.btnupdM)
+        Me.GroupBox1.Controls.Add(Me.btnremM)
+        Me.GroupBox1.Controls.Add(Me.dgvMemberdetails)
+        Me.GroupBox1.Controls.Add(Me.btnaddM)
+        Me.GroupBox1.Controls.Add(Me.Label9)
+        Me.GroupBox1.Controls.Add(Me.Label8)
+        Me.GroupBox1.Controls.Add(Me.Label7)
+        Me.GroupBox1.Controls.Add(Me.txtmemconno)
+        Me.GroupBox1.Controls.Add(Me.Label29)
+        Me.GroupBox1.Controls.Add(Me.Label20)
+        Me.GroupBox1.Controls.Add(Me.txtmememail)
+        Me.GroupBox1.Controls.Add(Me.txtmemname)
+        Me.GroupBox1.Font = New System.Drawing.Font("Tahoma", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.GroupBox1.Location = New System.Drawing.Point(522, 77)
+        Me.GroupBox1.Name = "GroupBox1"
+        Me.GroupBox1.Size = New System.Drawing.Size(496, 221)
+        Me.GroupBox1.TabIndex = 10
+        Me.GroupBox1.TabStop = False
+        Me.GroupBox1.Text = "Occupier Details"
+        '
+        'btnclrM
+        '
+        Me.btnclrM.BackgroundImage = Global.ORIENT_PESO_Based_Barcode_Printing_Sys.My.Resources.Resources.clr
+        Me.btnclrM.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch
+        Me.btnclrM.FlatStyle = System.Windows.Forms.FlatStyle.Flat
+        Me.btnclrM.Location = New System.Drawing.Point(457, 81)
+        Me.btnclrM.Name = "btnclrM"
+        Me.btnclrM.Size = New System.Drawing.Size(33, 30)
+        Me.btnclrM.TabIndex = 44
+        Me.btnclrM.UseVisualStyleBackColor = True
+        '
+        'btnupdM
+        '
+        Me.btnupdM.BackgroundImage = Global.ORIENT_PESO_Based_Barcode_Printing_Sys.My.Resources.Resources.udpM
+        Me.btnupdM.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch
+        Me.btnupdM.FlatStyle = System.Windows.Forms.FlatStyle.Flat
+        Me.btnupdM.Location = New System.Drawing.Point(421, 81)
+        Me.btnupdM.Name = "btnupdM"
+        Me.btnupdM.Size = New System.Drawing.Size(33, 30)
+        Me.btnupdM.TabIndex = 66
+        Me.btnupdM.UseVisualStyleBackColor = True
+        '
+        'dgvMemberdetails
+        '
+        Me.dgvMemberdetails.AllowUserToAddRows = False
+        Me.dgvMemberdetails.AllowUserToDeleteRows = False
+        Me.dgvMemberdetails.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.AllCells
+        Me.dgvMemberdetails.AutoSizeRowsMode = System.Windows.Forms.DataGridViewAutoSizeRowsMode.AllCells
+        Me.dgvMemberdetails.BackgroundColor = System.Drawing.Color.Bisque
+        Me.dgvMemberdetails.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize
+        DataGridViewCellStyle1.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft
+        DataGridViewCellStyle1.BackColor = System.Drawing.Color.Bisque
+        DataGridViewCellStyle1.Font = New System.Drawing.Font("Tahoma", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        DataGridViewCellStyle1.ForeColor = System.Drawing.SystemColors.ControlText
+        DataGridViewCellStyle1.SelectionBackColor = System.Drawing.SystemColors.HotTrack
+        DataGridViewCellStyle1.SelectionForeColor = System.Drawing.SystemColors.ControlLightLight
+        DataGridViewCellStyle1.WrapMode = System.Windows.Forms.DataGridViewTriState.[False]
+        Me.dgvMemberdetails.DefaultCellStyle = DataGridViewCellStyle1
+        Me.dgvMemberdetails.EditMode = System.Windows.Forms.DataGridViewEditMode.EditProgrammatically
+        Me.dgvMemberdetails.Location = New System.Drawing.Point(6, 115)
+        Me.dgvMemberdetails.Name = "dgvMemberdetails"
+        Me.dgvMemberdetails.ReadOnly = True
+        Me.dgvMemberdetails.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect
+        Me.dgvMemberdetails.Size = New System.Drawing.Size(483, 99)
+        Me.dgvMemberdetails.TabIndex = 10
+        '
+        'Label9
+        '
+        Me.Label9.AutoSize = True
+        Me.Label9.Font = New System.Drawing.Font("Tahoma", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label9.Location = New System.Drawing.Point(12, 78)
+        Me.Label9.Name = "Label9"
+        Me.Label9.Size = New System.Drawing.Size(88, 16)
+        Me.Label9.TabIndex = 8
+        Me.Label9.Text = "Contact No.:"
+        '
+        'Label8
+        '
+        Me.Label8.AutoSize = True
+        Me.Label8.Font = New System.Drawing.Font("Tahoma", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label8.Location = New System.Drawing.Point(55, 52)
+        Me.Label8.Name = "Label8"
+        Me.Label8.Size = New System.Drawing.Size(45, 16)
+        Me.Label8.TabIndex = 8
+        Me.Label8.Text = "Email:"
+        '
+        'Label7
+        '
+        Me.Label7.AutoSize = True
+        Me.Label7.Font = New System.Drawing.Font("Tahoma", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label7.Location = New System.Drawing.Point(52, 25)
+        Me.Label7.Name = "Label7"
+        Me.Label7.Size = New System.Drawing.Size(48, 16)
+        Me.Label7.TabIndex = 8
+        Me.Label7.Text = "Name:"
+        '
+        'txtmemconno
+        '
+        Me.txtmemconno.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
+        Me.txtmemconno.Font = New System.Drawing.Font("Tahoma", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.txtmemconno.Location = New System.Drawing.Point(115, 75)
+        Me.txtmemconno.Name = "txtmemconno"
+        Me.txtmemconno.Size = New System.Drawing.Size(228, 23)
+        Me.txtmemconno.TabIndex = 7
+        '
+        'Label29
+        '
+        Me.Label29.AutoSize = True
+        Me.Label29.Font = New System.Drawing.Font("Tahoma", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label29.ForeColor = System.Drawing.Color.Red
+        Me.Label29.Location = New System.Drawing.Point(97, 78)
+        Me.Label29.Name = "Label29"
+        Me.Label29.Size = New System.Drawing.Size(16, 16)
+        Me.Label29.TabIndex = 8
+        Me.Label29.Text = "*"
+        '
+        'Label20
+        '
+        Me.Label20.AutoSize = True
+        Me.Label20.Font = New System.Drawing.Font("Tahoma", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label20.ForeColor = System.Drawing.Color.Red
+        Me.Label20.Location = New System.Drawing.Point(97, 24)
+        Me.Label20.Name = "Label20"
+        Me.Label20.Size = New System.Drawing.Size(16, 16)
+        Me.Label20.TabIndex = 8
+        Me.Label20.Text = "*"
+        '
+        'txtmememail
+        '
+        Me.txtmememail.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
+        Me.txtmememail.Font = New System.Drawing.Font("Tahoma", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.txtmememail.Location = New System.Drawing.Point(115, 48)
+        Me.txtmememail.Name = "txtmememail"
+        Me.txtmememail.Size = New System.Drawing.Size(363, 23)
+        Me.txtmememail.TabIndex = 6
+        '
+        'txtmemname
+        '
+        Me.txtmemname.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
+        Me.txtmemname.Font = New System.Drawing.Font("Tahoma", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.txtmemname.Location = New System.Drawing.Point(115, 21)
+        Me.txtmemname.Name = "txtmemname"
+        Me.txtmemname.Size = New System.Drawing.Size(363, 23)
+        Me.txtmemname.TabIndex = 5
+        '
+        'GroupBox2
+        '
+        Me.GroupBox2.Controls.Add(Me.cboTahsil)
+        Me.GroupBox2.Controls.Add(Me.cboDistrict)
+        Me.GroupBox2.Controls.Add(Me.cbocity)
+        Me.GroupBox2.Controls.Add(Me.Label28)
+        Me.GroupBox2.Controls.Add(Me.Label26)
+        Me.GroupBox2.Controls.Add(Me.Label6)
+        Me.GroupBox2.Controls.Add(Me.Label27)
+        Me.GroupBox2.Controls.Add(Me.Label25)
+        Me.GroupBox2.Controls.Add(Me.Label18)
+        Me.GroupBox2.Controls.Add(Me.cbostate)
+        Me.GroupBox2.Controls.Add(Me.rtxtaddr)
+        Me.GroupBox2.Controls.Add(Me.btnaddState)
+        Me.GroupBox2.Controls.Add(Me.Label5)
+        Me.GroupBox2.Controls.Add(Me.Label3)
+        Me.GroupBox2.Controls.Add(Me.Label17)
+        Me.GroupBox2.Controls.Add(Me.Label16)
+        Me.GroupBox2.Font = New System.Drawing.Font("Tahoma", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.GroupBox2.Location = New System.Drawing.Point(5, 77)
+        Me.GroupBox2.Name = "GroupBox2"
+        Me.GroupBox2.Size = New System.Drawing.Size(512, 212)
+        Me.GroupBox2.TabIndex = 10
+        Me.GroupBox2.TabStop = False
+        Me.GroupBox2.Text = "Contact Details"
+        '
+        'cboTahsil
+        '
+        Me.cboTahsil.FlatStyle = System.Windows.Forms.FlatStyle.Flat
+        Me.cboTahsil.FormattingEnabled = True
+        Me.cboTahsil.Location = New System.Drawing.Point(90, 182)
+        Me.cboTahsil.Name = "cboTahsil"
+        Me.cboTahsil.Size = New System.Drawing.Size(231, 24)
+        Me.cboTahsil.TabIndex = 15
+        '
+        'cboDistrict
+        '
+        Me.cboDistrict.FlatStyle = System.Windows.Forms.FlatStyle.Flat
+        Me.cboDistrict.FormattingEnabled = True
+        Me.cboDistrict.Location = New System.Drawing.Point(90, 121)
+        Me.cboDistrict.Name = "cboDistrict"
+        Me.cboDistrict.Size = New System.Drawing.Size(231, 24)
+        Me.cboDistrict.TabIndex = 14
+        '
+        'cbocity
+        '
+        Me.cbocity.FlatStyle = System.Windows.Forms.FlatStyle.Flat
+        Me.cbocity.FormattingEnabled = True
+        Me.cbocity.Location = New System.Drawing.Point(90, 151)
+        Me.cbocity.Name = "cbocity"
+        Me.cbocity.Size = New System.Drawing.Size(231, 24)
+        Me.cbocity.TabIndex = 13
+        '
+        'Label28
+        '
+        Me.Label28.AutoSize = True
+        Me.Label28.Font = New System.Drawing.Font("Tahoma", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label28.Location = New System.Drawing.Point(26, 185)
+        Me.Label28.Name = "Label28"
+        Me.Label28.Size = New System.Drawing.Size(49, 16)
+        Me.Label28.TabIndex = 19
+        Me.Label28.Text = "Tahsil:"
+        '
+        'Label26
+        '
+        Me.Label26.AutoSize = True
+        Me.Label26.Font = New System.Drawing.Font("Tahoma", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label26.Location = New System.Drawing.Point(14, 123)
+        Me.Label26.Name = "Label26"
+        Me.Label26.Size = New System.Drawing.Size(60, 16)
+        Me.Label26.TabIndex = 20
+        Me.Label26.Text = "District:"
+        '
+        'Label6
+        '
+        Me.Label6.AutoSize = True
+        Me.Label6.Font = New System.Drawing.Font("Tahoma", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label6.Location = New System.Drawing.Point(37, 154)
+        Me.Label6.Name = "Label6"
+        Me.Label6.Size = New System.Drawing.Size(38, 16)
+        Me.Label6.TabIndex = 21
+        Me.Label6.Text = "City:"
+        '
+        'Label27
+        '
+        Me.Label27.AutoSize = True
+        Me.Label27.Font = New System.Drawing.Font("Tahoma", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label27.ForeColor = System.Drawing.Color.Red
+        Me.Label27.Location = New System.Drawing.Point(71, 184)
+        Me.Label27.Name = "Label27"
+        Me.Label27.Size = New System.Drawing.Size(16, 16)
+        Me.Label27.TabIndex = 16
+        Me.Label27.Text = "*"
+        '
+        'Label25
+        '
+        Me.Label25.AutoSize = True
+        Me.Label25.Font = New System.Drawing.Font("Tahoma", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label25.ForeColor = System.Drawing.Color.Red
+        Me.Label25.Location = New System.Drawing.Point(70, 123)
+        Me.Label25.Name = "Label25"
+        Me.Label25.Size = New System.Drawing.Size(16, 16)
+        Me.Label25.TabIndex = 17
+        Me.Label25.Text = "*"
+        '
+        'Label18
+        '
+        Me.Label18.AutoSize = True
+        Me.Label18.Font = New System.Drawing.Font("Tahoma", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label18.ForeColor = System.Drawing.Color.Red
+        Me.Label18.Location = New System.Drawing.Point(71, 153)
+        Me.Label18.Name = "Label18"
+        Me.Label18.Size = New System.Drawing.Size(16, 16)
+        Me.Label18.TabIndex = 18
+        Me.Label18.Text = "*"
+        '
+        'cbostate
+        '
+        Me.cbostate.FlatStyle = System.Windows.Forms.FlatStyle.Flat
+        Me.cbostate.FormattingEnabled = True
+        Me.cbostate.Location = New System.Drawing.Point(90, 90)
+        Me.cbostate.Name = "cbostate"
+        Me.cbostate.Size = New System.Drawing.Size(231, 24)
+        Me.cbostate.TabIndex = 3
+        '
+        'rtxtaddr
+        '
+        Me.rtxtaddr.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
+        Me.rtxtaddr.Location = New System.Drawing.Point(90, 20)
+        Me.rtxtaddr.Name = "rtxtaddr"
+        Me.rtxtaddr.Size = New System.Drawing.Size(408, 65)
+        Me.rtxtaddr.TabIndex = 2
+        Me.rtxtaddr.Text = ""
+        '
+        'Label5
+        '
+        Me.Label5.AutoSize = True
+        Me.Label5.Font = New System.Drawing.Font("Tahoma", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label5.Location = New System.Drawing.Point(26, 93)
+        Me.Label5.Name = "Label5"
+        Me.Label5.Size = New System.Drawing.Size(49, 16)
+        Me.Label5.TabIndex = 8
+        Me.Label5.Text = "State:"
+        '
+        'Label3
+        '
+        Me.Label3.AutoSize = True
+        Me.Label3.Font = New System.Drawing.Font("Tahoma", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label3.Location = New System.Drawing.Point(8, 22)
+        Me.Label3.Name = "Label3"
+        Me.Label3.Size = New System.Drawing.Size(67, 16)
+        Me.Label3.TabIndex = 8
+        Me.Label3.Text = "Address:"
+        '
+        'Label17
+        '
+        Me.Label17.AutoSize = True
+        Me.Label17.Font = New System.Drawing.Font("Tahoma", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label17.ForeColor = System.Drawing.Color.Red
+        Me.Label17.Location = New System.Drawing.Point(71, 93)
+        Me.Label17.Name = "Label17"
+        Me.Label17.Size = New System.Drawing.Size(16, 16)
+        Me.Label17.TabIndex = 8
+        Me.Label17.Text = "*"
+        '
+        'Label16
+        '
+        Me.Label16.AutoSize = True
+        Me.Label16.Font = New System.Drawing.Font("Tahoma", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label16.ForeColor = System.Drawing.Color.Red
+        Me.Label16.Location = New System.Drawing.Point(71, 21)
+        Me.Label16.Name = "Label16"
+        Me.Label16.Size = New System.Drawing.Size(16, 16)
+        Me.Label16.TabIndex = 8
+        Me.Label16.Text = "*"
+        '
+        'GroupBox3
+        '
+        Me.GroupBox3.Controls.Add(Me.cbounit)
+        Me.GroupBox3.Controls.Add(Me.dgvMagazineDetails)
+        Me.GroupBox3.Controls.Add(Me.dtpvalidity)
+        Me.GroupBox3.Controls.Add(Me.txtmagazine)
+        Me.GroupBox3.Controls.Add(Me.btnclrL)
+        Me.GroupBox3.Controls.Add(Me.btnremL)
+        Me.GroupBox3.Controls.Add(Me.btnupdL)
+        Me.GroupBox3.Controls.Add(Me.btnaddL)
+        Me.GroupBox3.Controls.Add(Me.txtwt)
+        Me.GroupBox3.Controls.Add(Me.Label21)
+        Me.GroupBox3.Controls.Add(Me.txtlicense)
+        Me.GroupBox3.Controls.Add(Me.Label14)
+        Me.GroupBox3.Controls.Add(Me.Label12)
+        Me.GroupBox3.Controls.Add(Me.Label13)
+        Me.GroupBox3.Controls.Add(Me.Label11)
+        Me.GroupBox3.Controls.Add(Me.Label10)
+        Me.GroupBox3.Controls.Add(Me.Label24)
+        Me.GroupBox3.Controls.Add(Me.Label23)
+        Me.GroupBox3.Controls.Add(Me.Label22)
+        Me.GroupBox3.Font = New System.Drawing.Font("Tahoma", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.GroupBox3.Location = New System.Drawing.Point(6, 296)
+        Me.GroupBox3.Name = "GroupBox3"
+        Me.GroupBox3.Size = New System.Drawing.Size(511, 223)
+        Me.GroupBox3.TabIndex = 11
+        Me.GroupBox3.TabStop = False
+        Me.GroupBox3.Text = "Magazine License Details"
+        '
+        'cbounit
+        '
+        Me.cbounit.FlatStyle = System.Windows.Forms.FlatStyle.Flat
+        Me.cbounit.FormattingEnabled = True
+        Me.cbounit.Items.AddRange(New Object() {"Kgs", "Mtrs", "Units"})
+        Me.cbounit.Location = New System.Drawing.Point(279, 112)
+        Me.cbounit.Name = "cbounit"
+        Me.cbounit.Size = New System.Drawing.Size(70, 24)
+        Me.cbounit.TabIndex = 112
+        '
+        'dgvMagazineDetails
+        '
+        Me.dgvMagazineDetails.AllowUserToAddRows = False
+        Me.dgvMagazineDetails.AllowUserToDeleteRows = False
+        Me.dgvMagazineDetails.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.AllCells
+        Me.dgvMagazineDetails.AutoSizeRowsMode = System.Windows.Forms.DataGridViewAutoSizeRowsMode.AllCells
+        Me.dgvMagazineDetails.BackgroundColor = System.Drawing.Color.Bisque
+        Me.dgvMagazineDetails.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize
+        DataGridViewCellStyle2.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft
+        DataGridViewCellStyle2.BackColor = System.Drawing.Color.Bisque
+        DataGridViewCellStyle2.Font = New System.Drawing.Font("Tahoma", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        DataGridViewCellStyle2.ForeColor = System.Drawing.SystemColors.ControlText
+        DataGridViewCellStyle2.SelectionBackColor = System.Drawing.SystemColors.HotTrack
+        DataGridViewCellStyle2.SelectionForeColor = System.Drawing.SystemColors.ControlLightLight
+        DataGridViewCellStyle2.WrapMode = System.Windows.Forms.DataGridViewTriState.[False]
+        Me.dgvMagazineDetails.DefaultCellStyle = DataGridViewCellStyle2
+        Me.dgvMagazineDetails.EditMode = System.Windows.Forms.DataGridViewEditMode.EditProgrammatically
+        Me.dgvMagazineDetails.Location = New System.Drawing.Point(7, 142)
+        Me.dgvMagazineDetails.Name = "dgvMagazineDetails"
+        Me.dgvMagazineDetails.ReadOnly = True
+        Me.dgvMagazineDetails.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect
+        Me.dgvMagazineDetails.Size = New System.Drawing.Size(496, 77)
+        Me.dgvMagazineDetails.TabIndex = 10
+        '
+        'dtpvalidity
+        '
+        Me.dtpvalidity.Location = New System.Drawing.Point(110, 84)
+        Me.dtpvalidity.Name = "dtpvalidity"
+        Me.dtpvalidity.Size = New System.Drawing.Size(134, 23)
+        Me.dtpvalidity.TabIndex = 11
+        '
+        'txtmagazine
+        '
+        Me.txtmagazine.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
+        Me.txtmagazine.Font = New System.Drawing.Font("Tahoma", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.txtmagazine.Location = New System.Drawing.Point(108, 27)
+        Me.txtmagazine.Name = "txtmagazine"
+        Me.txtmagazine.Size = New System.Drawing.Size(395, 23)
+        Me.txtmagazine.TabIndex = 9
+        '
+        'txtwt
+        '
+        Me.txtwt.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
+        Me.txtwt.Font = New System.Drawing.Font("Tahoma", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.txtwt.Location = New System.Drawing.Point(110, 113)
+        Me.txtwt.Name = "txtwt"
+        Me.txtwt.Size = New System.Drawing.Size(120, 23)
+        Me.txtwt.TabIndex = 12
+        '
+        'Label21
+        '
+        Me.Label21.AutoSize = True
+        Me.Label21.Font = New System.Drawing.Font("Tahoma", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label21.ForeColor = System.Drawing.Color.Red
+        Me.Label21.Location = New System.Drawing.Point(91, 30)
+        Me.Label21.Name = "Label21"
+        Me.Label21.Size = New System.Drawing.Size(16, 16)
+        Me.Label21.TabIndex = 8
+        Me.Label21.Text = "*"
+        '
+        'txtlicense
+        '
+        Me.txtlicense.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
+        Me.txtlicense.Font = New System.Drawing.Font("Tahoma", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.txtlicense.Location = New System.Drawing.Point(108, 56)
+        Me.txtlicense.Name = "txtlicense"
+        Me.txtlicense.Size = New System.Drawing.Size(395, 23)
+        Me.txtlicense.TabIndex = 10
+        '
+        'Label14
+        '
+        Me.Label14.AutoSize = True
+        Me.Label14.Font = New System.Drawing.Font("Tahoma", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label14.Location = New System.Drawing.Point(242, 118)
+        Me.Label14.Name = "Label14"
+        Me.Label14.Size = New System.Drawing.Size(38, 16)
+        Me.Label14.TabIndex = 8
+        Me.Label14.Text = "Unit:"
+        '
+        'Label12
+        '
+        Me.Label12.AutoSize = True
+        Me.Label12.Font = New System.Drawing.Font("Tahoma", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label12.Location = New System.Drawing.Point(21, 31)
+        Me.Label12.Name = "Label12"
+        Me.Label12.Size = New System.Drawing.Size(60, 16)
+        Me.Label12.TabIndex = 8
+        Me.Label12.Text = "GST No.:"
+        '
+        'Label13
+        '
+        Me.Label13.AutoSize = True
+        Me.Label13.Font = New System.Drawing.Font("Tahoma", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label13.Location = New System.Drawing.Point(36, 116)
+        Me.Label13.Name = "Label13"
+        Me.Label13.Size = New System.Drawing.Size(59, 16)
+        Me.Label13.TabIndex = 8
+        Me.Label13.Text = "Weight:"
+        '
+        'Label11
+        '
+        Me.Label11.AutoSize = True
+        Me.Label11.Font = New System.Drawing.Font("Tahoma", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label11.Location = New System.Drawing.Point(34, 89)
+        Me.Label11.Name = "Label11"
+        Me.Label11.Size = New System.Drawing.Size(61, 16)
+        Me.Label11.TabIndex = 8
+        Me.Label11.Text = "Validity:"
+        '
+        'Label10
+        '
+        Me.Label10.AutoSize = True
+        Me.Label10.Font = New System.Drawing.Font("Tahoma", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label10.Location = New System.Drawing.Point(10, 60)
+        Me.Label10.Name = "Label10"
+        Me.Label10.Size = New System.Drawing.Size(85, 16)
+        Me.Label10.TabIndex = 8
+        Me.Label10.Text = "License No.:"
+        '
+        'Label24
+        '
+        Me.Label24.AutoSize = True
+        Me.Label24.Font = New System.Drawing.Font("Tahoma", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label24.ForeColor = System.Drawing.Color.Red
+        Me.Label24.Location = New System.Drawing.Point(91, 116)
+        Me.Label24.Name = "Label24"
+        Me.Label24.Size = New System.Drawing.Size(16, 16)
+        Me.Label24.TabIndex = 8
+        Me.Label24.Text = "*"
+        '
+        'Label23
+        '
+        Me.Label23.AutoSize = True
+        Me.Label23.Font = New System.Drawing.Font("Tahoma", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label23.ForeColor = System.Drawing.Color.Red
+        Me.Label23.Location = New System.Drawing.Point(91, 88)
+        Me.Label23.Name = "Label23"
+        Me.Label23.Size = New System.Drawing.Size(16, 16)
+        Me.Label23.TabIndex = 8
+        Me.Label23.Text = "*"
+        '
+        'Label22
+        '
+        Me.Label22.AutoSize = True
+        Me.Label22.Font = New System.Drawing.Font("Tahoma", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label22.ForeColor = System.Drawing.Color.Red
+        Me.Label22.Location = New System.Drawing.Point(91, 60)
+        Me.Label22.Name = "Label22"
+        Me.Label22.Size = New System.Drawing.Size(16, 16)
+        Me.Label22.TabIndex = 8
+        Me.Label22.Text = "*"
+        '
+        'GroupBox4
+        '
+        Me.GroupBox4.Controls.Add(Me.dgvCustM)
+        Me.GroupBox4.Font = New System.Drawing.Font("Tahoma", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.GroupBox4.Location = New System.Drawing.Point(5, 527)
+        Me.GroupBox4.Name = "GroupBox4"
+        Me.GroupBox4.Size = New System.Drawing.Size(1011, 139)
+        Me.GroupBox4.TabIndex = 12
+        Me.GroupBox4.TabStop = False
+        Me.GroupBox4.Text = "Customer Data"
+        '
+        'dgvCustM
+        '
+        Me.dgvCustM.AllowUserToAddRows = False
+        Me.dgvCustM.AllowUserToDeleteRows = False
+        Me.dgvCustM.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.AllCells
+        Me.dgvCustM.AutoSizeRowsMode = System.Windows.Forms.DataGridViewAutoSizeRowsMode.AllCells
+        Me.dgvCustM.BackgroundColor = System.Drawing.Color.Bisque
+        Me.dgvCustM.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize
+        DataGridViewCellStyle3.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft
+        DataGridViewCellStyle3.BackColor = System.Drawing.Color.Bisque
+        DataGridViewCellStyle3.Font = New System.Drawing.Font("Tahoma", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        DataGridViewCellStyle3.ForeColor = System.Drawing.SystemColors.ControlText
+        DataGridViewCellStyle3.SelectionBackColor = System.Drawing.SystemColors.HotTrack
+        DataGridViewCellStyle3.SelectionForeColor = System.Drawing.SystemColors.ControlLightLight
+        DataGridViewCellStyle3.WrapMode = System.Windows.Forms.DataGridViewTriState.[False]
+        Me.dgvCustM.DefaultCellStyle = DataGridViewCellStyle3
+        Me.dgvCustM.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.dgvCustM.EditMode = System.Windows.Forms.DataGridViewEditMode.EditProgrammatically
+        Me.dgvCustM.Location = New System.Drawing.Point(3, 19)
+        Me.dgvCustM.Name = "dgvCustM"
+        Me.dgvCustM.ReadOnly = True
+        Me.dgvCustM.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect
+        Me.dgvCustM.Size = New System.Drawing.Size(1005, 117)
+        Me.dgvCustM.TabIndex = 10
+        '
+        'Label15
+        '
+        Me.Label15.AutoSize = True
+        Me.Label15.Font = New System.Drawing.Font("Tahoma", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label15.Location = New System.Drawing.Point(523, 497)
+        Me.Label15.Name = "Label15"
+        Me.Label15.Size = New System.Drawing.Size(58, 16)
+        Me.Label15.TabIndex = 8
+        Me.Label15.Text = "Search:"
+        '
+        'txtsrch
+        '
+        Me.txtsrch.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
+        Me.txtsrch.Font = New System.Drawing.Font("Tahoma", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.txtsrch.Location = New System.Drawing.Point(580, 494)
+        Me.txtsrch.Name = "txtsrch"
+        Me.txtsrch.Size = New System.Drawing.Size(404, 23)
+        Me.txtsrch.TabIndex = 77
+        '
+        'Label19
+        '
+        Me.Label19.AutoSize = True
+        Me.Label19.Font = New System.Drawing.Font("Tahoma", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label19.ForeColor = System.Drawing.Color.Red
+        Me.Label19.Location = New System.Drawing.Point(384, 53)
+        Me.Label19.Name = "Label19"
+        Me.Label19.Size = New System.Drawing.Size(16, 16)
+        Me.Label19.TabIndex = 8
+        Me.Label19.Text = "*"
+        '
+        'btnexcel
+        '
+        Me.btnexcel.BackgroundImage = Global.ORIENT_PESO_Based_Barcode_Printing_Sys.My.Resources.Resources.excel
+        Me.btnexcel.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch
+        Me.btnexcel.FlatStyle = System.Windows.Forms.FlatStyle.Flat
+        Me.btnexcel.Location = New System.Drawing.Point(832, 401)
+        Me.btnexcel.Name = "btnexcel"
+        Me.btnexcel.Size = New System.Drawing.Size(43, 47)
+        Me.btnexcel.TabIndex = 33
+        Me.btnexcel.UseVisualStyleBackColor = True
+        '
+        'btnclr
+        '
+        Me.btnclr.BackgroundImage = Global.ORIENT_PESO_Based_Barcode_Printing_Sys.My.Resources.Resources.clr
+        Me.btnclr.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch
+        Me.btnclr.FlatStyle = System.Windows.Forms.FlatStyle.Flat
+        Me.btnclr.Location = New System.Drawing.Point(783, 401)
+        Me.btnclr.Name = "btnclr"
+        Me.btnclr.Size = New System.Drawing.Size(42, 47)
+        Me.btnclr.TabIndex = 34
+        Me.btnclr.UseVisualStyleBackColor = True
+        '
+        'btndelete
+        '
+        Me.btndelete.BackgroundImage = Global.ORIENT_PESO_Based_Barcode_Printing_Sys.My.Resources.Resources.delete
+        Me.btndelete.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch
+        Me.btndelete.Enabled = False
+        Me.btndelete.FlatStyle = System.Windows.Forms.FlatStyle.Flat
+        Me.btndelete.Location = New System.Drawing.Point(733, 402)
+        Me.btndelete.Name = "btndelete"
+        Me.btndelete.Size = New System.Drawing.Size(42, 47)
+        Me.btndelete.TabIndex = 30
+        Me.btndelete.UseVisualStyleBackColor = True
+        '
+        'btnupdate
+        '
+        Me.btnupdate.BackgroundImage = Global.ORIENT_PESO_Based_Barcode_Printing_Sys.My.Resources.Resources.upd
+        Me.btnupdate.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch
+        Me.btnupdate.Enabled = False
+        Me.btnupdate.FlatStyle = System.Windows.Forms.FlatStyle.Flat
+        Me.btnupdate.Location = New System.Drawing.Point(684, 402)
+        Me.btnupdate.Name = "btnupdate"
+        Me.btnupdate.Size = New System.Drawing.Size(42, 47)
+        Me.btnupdate.TabIndex = 31
+        Me.btnupdate.UseVisualStyleBackColor = True
+        '
+        'btnadd
+        '
+        Me.btnadd.BackgroundImage = Global.ORIENT_PESO_Based_Barcode_Printing_Sys.My.Resources.Resources.add
+        Me.btnadd.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch
+        Me.btnadd.FlatStyle = System.Windows.Forms.FlatStyle.Flat
+        Me.btnadd.Location = New System.Drawing.Point(635, 402)
+        Me.btnadd.Name = "btnadd"
+        Me.btnadd.Size = New System.Drawing.Size(42, 47)
+        Me.btnadd.TabIndex = 14
+        Me.btnadd.UseVisualStyleBackColor = True
+        '
+        'pbsrch
+        '
+        Me.pbsrch.BackgroundImage = Global.ORIENT_PESO_Based_Barcode_Printing_Sys.My.Resources.Resources.srch1
+        Me.pbsrch.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch
+        Me.pbsrch.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
+        Me.pbsrch.Location = New System.Drawing.Point(987, 493)
+        Me.pbsrch.Name = "pbsrch"
+        Me.pbsrch.Size = New System.Drawing.Size(23, 23)
+        Me.pbsrch.TabIndex = 14
+        Me.pbsrch.TabStop = False
+        '
+        'btnclrL
+        '
+        Me.btnclrL.BackgroundImage = Global.ORIENT_PESO_Based_Barcode_Printing_Sys.My.Resources.Resources.clr
+        Me.btnclrL.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch
+        Me.btnclrL.FlatStyle = System.Windows.Forms.FlatStyle.Flat
+        Me.btnclrL.Location = New System.Drawing.Point(470, 107)
+        Me.btnclrL.Name = "btnclrL"
+        Me.btnclrL.Size = New System.Drawing.Size(33, 30)
+        Me.btnclrL.TabIndex = 111
+        Me.btnclrL.UseVisualStyleBackColor = True
+        '
+        'btnremL
+        '
+        Me.btnremL.BackgroundImage = Global.ORIENT_PESO_Based_Barcode_Printing_Sys.My.Resources.Resources.removeL
+        Me.btnremL.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch
+        Me.btnremL.FlatStyle = System.Windows.Forms.FlatStyle.Flat
+        Me.btnremL.Location = New System.Drawing.Point(396, 107)
+        Me.btnremL.Name = "btnremL"
+        Me.btnremL.Size = New System.Drawing.Size(33, 30)
+        Me.btnremL.TabIndex = 111
+        Me.btnremL.UseVisualStyleBackColor = True
+        '
+        'btnupdL
+        '
+        Me.btnupdL.BackgroundImage = Global.ORIENT_PESO_Based_Barcode_Printing_Sys.My.Resources.Resources.updL
+        Me.btnupdL.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch
+        Me.btnupdL.FlatStyle = System.Windows.Forms.FlatStyle.Flat
+        Me.btnupdL.Location = New System.Drawing.Point(433, 107)
+        Me.btnupdL.Name = "btnupdL"
+        Me.btnupdL.Size = New System.Drawing.Size(33, 30)
+        Me.btnupdL.TabIndex = 111
+        Me.btnupdL.UseVisualStyleBackColor = True
+        '
+        'btnaddL
+        '
+        Me.btnaddL.BackgroundImage = Global.ORIENT_PESO_Based_Barcode_Printing_Sys.My.Resources.Resources.adl
+        Me.btnaddL.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch
+        Me.btnaddL.FlatStyle = System.Windows.Forms.FlatStyle.Flat
+        Me.btnaddL.Location = New System.Drawing.Point(359, 107)
+        Me.btnaddL.Name = "btnaddL"
+        Me.btnaddL.Size = New System.Drawing.Size(33, 30)
+        Me.btnaddL.TabIndex = 13
+        Me.btnaddL.UseVisualStyleBackColor = True
+        '
+        'btnaddState
+        '
+        Me.btnaddState.BackgroundImage = Global.ORIENT_PESO_Based_Barcode_Printing_Sys.My.Resources.Resources.masterDt
+        Me.btnaddState.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch
+        Me.btnaddState.FlatStyle = System.Windows.Forms.FlatStyle.Flat
+        Me.btnaddState.Location = New System.Drawing.Point(326, 89)
+        Me.btnaddState.Name = "btnaddState"
+        Me.btnaddState.Size = New System.Drawing.Size(29, 26)
+        Me.btnaddState.TabIndex = 12
+        Me.btnaddState.UseVisualStyleBackColor = True
+        '
+        'btnremM
+        '
+        Me.btnremM.BackgroundImage = Global.ORIENT_PESO_Based_Barcode_Printing_Sys.My.Resources.Resources.remM
+        Me.btnremM.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch
+        Me.btnremM.FlatStyle = System.Windows.Forms.FlatStyle.Flat
+        Me.btnremM.Location = New System.Drawing.Point(385, 81)
+        Me.btnremM.Name = "btnremM"
+        Me.btnremM.Size = New System.Drawing.Size(33, 30)
+        Me.btnremM.TabIndex = 55
+        Me.btnremM.UseVisualStyleBackColor = True
+        '
+        'btnaddM
+        '
+        Me.btnaddM.BackgroundImage = Global.ORIENT_PESO_Based_Barcode_Printing_Sys.My.Resources.Resources.add1
+        Me.btnaddM.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch
+        Me.btnaddM.FlatStyle = System.Windows.Forms.FlatStyle.Flat
+        Me.btnaddM.Location = New System.Drawing.Point(349, 81)
+        Me.btnaddM.Name = "btnaddM"
+        Me.btnaddM.Size = New System.Drawing.Size(33, 30)
+        Me.btnaddM.TabIndex = 8
+        Me.btnaddM.UseVisualStyleBackColor = True
+        '
+        'PictureBox1
+        '
+        Me.PictureBox1.BackgroundImage = Global.ORIENT_PESO_Based_Barcode_Printing_Sys.My.Resources.Resources.masterDt
+        Me.PictureBox1.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch
+        Me.PictureBox1.Location = New System.Drawing.Point(4, 5)
+        Me.PictureBox1.Name = "PictureBox1"
+        Me.PictureBox1.Size = New System.Drawing.Size(36, 37)
+        Me.PictureBox1.TabIndex = 3
+        Me.PictureBox1.TabStop = False
+        '
+        'frmCustomerMaster
+        '
+        Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.None
+        Me.BackColor = System.Drawing.Color.Wheat
+        Me.ClientSize = New System.Drawing.Size(1020, 669)
+        Me.Controls.Add(Me.btnexcel)
+        Me.Controls.Add(Me.btnclr)
+        Me.Controls.Add(Me.btndelete)
+        Me.Controls.Add(Me.btnupdate)
+        Me.Controls.Add(Me.btnadd)
+        Me.Controls.Add(Me.pbsrch)
+        Me.Controls.Add(Me.txtsrch)
+        Me.Controls.Add(Me.Label19)
+        Me.Controls.Add(Me.GroupBox4)
+        Me.Controls.Add(Me.GroupBox3)
+        Me.Controls.Add(Me.GroupBox2)
+        Me.Controls.Add(Me.GroupBox1)
+        Me.Controls.Add(Me.Label15)
+        Me.Controls.Add(Me.txtcname)
+        Me.Controls.Add(Me.Label1)
+        Me.Controls.Add(Me.txtID)
+        Me.Controls.Add(Me.Label4)
+        Me.Controls.Add(Me.Panel1)
+        Me.FormBorderStyle = System.Windows.Forms.FormBorderStyle.Fixed3D
+        Me.Icon = CType(resources.GetObject("$this.Icon"), System.Drawing.Icon)
+        Me.MaximizeBox = False
+        Me.Name = "frmCustomerMaster"
+        Me.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen
+        Me.Text = "Customer Master"
+        Me.Panel1.ResumeLayout(False)
+        Me.Panel1.PerformLayout()
+        Me.GroupBox1.ResumeLayout(False)
+        Me.GroupBox1.PerformLayout()
+        CType(Me.dgvMemberdetails, System.ComponentModel.ISupportInitialize).EndInit()
+        Me.GroupBox2.ResumeLayout(False)
+        Me.GroupBox2.PerformLayout()
+        Me.GroupBox3.ResumeLayout(False)
+        Me.GroupBox3.PerformLayout()
+        CType(Me.dgvMagazineDetails, System.ComponentModel.ISupportInitialize).EndInit()
+        Me.GroupBox4.ResumeLayout(False)
+        CType(Me.dgvCustM, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Me.pbsrch, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Me.PictureBox1, System.ComponentModel.ISupportInitialize).EndInit()
+        Me.ResumeLayout(False)
+        Me.PerformLayout()
+
+    End Sub
+    Friend WithEvents Label2 As System.Windows.Forms.Label
+    Friend WithEvents PictureBox1 As System.Windows.Forms.PictureBox
+    Friend WithEvents Panel1 As System.Windows.Forms.Panel
+    Friend WithEvents txtID As System.Windows.Forms.TextBox
+    Friend WithEvents Label4 As System.Windows.Forms.Label
+    Friend WithEvents txtcname As System.Windows.Forms.TextBox
+    Friend WithEvents Label1 As System.Windows.Forms.Label
+    Friend WithEvents GroupBox1 As System.Windows.Forms.GroupBox
+    Friend WithEvents GroupBox2 As System.Windows.Forms.GroupBox
+    Friend WithEvents Label3 As System.Windows.Forms.Label
+    Friend WithEvents rtxtaddr As System.Windows.Forms.RichTextBox
+    Friend WithEvents cbostate As System.Windows.Forms.ComboBox
+    Friend WithEvents Label5 As System.Windows.Forms.Label
+    Friend WithEvents Label9 As System.Windows.Forms.Label
+    Friend WithEvents Label8 As System.Windows.Forms.Label
+    Friend WithEvents Label7 As System.Windows.Forms.Label
+    Friend WithEvents txtmemconno As System.Windows.Forms.TextBox
+    Friend WithEvents txtmememail As System.Windows.Forms.TextBox
+    Friend WithEvents txtmemname As System.Windows.Forms.TextBox
+    Friend WithEvents dgvMemberdetails As System.Windows.Forms.DataGridView
+    Friend WithEvents GroupBox3 As System.Windows.Forms.GroupBox
+    Friend WithEvents txtlicense As System.Windows.Forms.TextBox
+    Friend WithEvents Label10 As System.Windows.Forms.Label
+    Friend WithEvents Label11 As System.Windows.Forms.Label
+    Friend WithEvents dtpvalidity As System.Windows.Forms.DateTimePicker
+    Friend WithEvents txtmagazine As System.Windows.Forms.TextBox
+    Friend WithEvents Label12 As System.Windows.Forms.Label
+    Friend WithEvents txtwt As System.Windows.Forms.TextBox
+    Friend WithEvents Label13 As System.Windows.Forms.Label
+    Friend WithEvents Label14 As System.Windows.Forms.Label
+    Friend WithEvents dgvMagazineDetails As System.Windows.Forms.DataGridView
+    Friend WithEvents btnaddM As System.Windows.Forms.Button
+    Friend WithEvents btnremM As System.Windows.Forms.Button
+    Friend WithEvents btnclrM As System.Windows.Forms.Button
+    Friend WithEvents btnaddL As System.Windows.Forms.Button
+    Friend WithEvents btnremL As System.Windows.Forms.Button
+    Friend WithEvents btnclrL As System.Windows.Forms.Button
+    Friend WithEvents GroupBox4 As System.Windows.Forms.GroupBox
+    Friend WithEvents dgvCustM As System.Windows.Forms.DataGridView
+    Friend WithEvents Label15 As System.Windows.Forms.Label
+    Friend WithEvents pbsrch As System.Windows.Forms.PictureBox
+    Friend WithEvents txtsrch As System.Windows.Forms.TextBox
+    Friend WithEvents Label16 As System.Windows.Forms.Label
+    Friend WithEvents Label17 As System.Windows.Forms.Label
+    Friend WithEvents Label19 As System.Windows.Forms.Label
+    Friend WithEvents Label20 As System.Windows.Forms.Label
+    Friend WithEvents Label21 As System.Windows.Forms.Label
+    Friend WithEvents Label22 As System.Windows.Forms.Label
+    Friend WithEvents Label24 As System.Windows.Forms.Label
+    Friend WithEvents Label23 As System.Windows.Forms.Label
+    Friend WithEvents btnexcel As System.Windows.Forms.Button
+    Friend WithEvents btnclr As System.Windows.Forms.Button
+    Friend WithEvents btndelete As System.Windows.Forms.Button
+    Friend WithEvents btnupdate As System.Windows.Forms.Button
+    Friend WithEvents btnadd As System.Windows.Forms.Button
+    Friend WithEvents sfdiag As System.Windows.Forms.SaveFileDialog
+    Friend WithEvents btnupdM As System.Windows.Forms.Button
+    Friend WithEvents btnaddState As System.Windows.Forms.Button
+    Friend WithEvents btnupdL As System.Windows.Forms.Button
+    Friend WithEvents cboTahsil As System.Windows.Forms.ComboBox
+    Friend WithEvents cboDistrict As System.Windows.Forms.ComboBox
+    Friend WithEvents cbocity As System.Windows.Forms.ComboBox
+    Friend WithEvents Label28 As System.Windows.Forms.Label
+    Friend WithEvents Label26 As System.Windows.Forms.Label
+    Friend WithEvents Label6 As System.Windows.Forms.Label
+    Friend WithEvents Label27 As System.Windows.Forms.Label
+    Friend WithEvents Label25 As System.Windows.Forms.Label
+    Friend WithEvents Label18 As System.Windows.Forms.Label
+    Friend WithEvents cbounit As System.Windows.Forms.ComboBox
+    Friend WithEvents Label29 As System.Windows.Forms.Label
+
+End Class

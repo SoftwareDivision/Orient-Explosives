@@ -1,0 +1,410 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Project 2023-24\\ORIENT EXPL\\ORIENT EXPL\\ORIENT_PESO_Based_Barcode_Printing_Sys\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{38470DFF-25BD-412F-8DA0-21B426D6914C}|ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys.vbproj|D:\\Project 2023-24\\ORIENT EXPL\\ORIENT EXPL\\ORIENT_PESO_Based_Barcode_Printing_Sys\\orient_peso_based_barcode_printing_sys\\frmemuonlineprinting.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{38470DFF-25BD-412F-8DA0-21B426D6914C}|ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys.vbproj|solutionrelative:orient_peso_based_barcode_printing_sys\\frmemuonlineprinting.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38470DFF-25BD-412F-8DA0-21B426D6914C}|ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys.vbproj|D:\\Project 2023-24\\ORIENT EXPL\\ORIENT EXPL\\ORIENT_PESO_Based_Barcode_Printing_Sys\\orient_peso_based_barcode_printing_sys\\frmslurryonlineprinting.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{38470DFF-25BD-412F-8DA0-21B426D6914C}|ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys.vbproj|solutionrelative:orient_peso_based_barcode_printing_sys\\frmslurryonlineprinting.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38470DFF-25BD-412F-8DA0-21B426D6914C}|ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys.vbproj|d:\\project 2023-24\\orient expl\\orient expl\\orient_peso_based_barcode_printing_sys\\orient_peso_based_barcode_printing_sys\\frml2barcodegeneration.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{38470DFF-25BD-412F-8DA0-21B426D6914C}|ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys.vbproj|solutionrelative:orient_peso_based_barcode_printing_sys\\frml2barcodegeneration.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38470DFF-25BD-412F-8DA0-21B426D6914C}|ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys.vbproj|D:\\Project 2023-24\\ORIENT EXPL\\ORIENT EXPL\\ORIENT_PESO_Based_Barcode_Printing_Sys\\orient_peso_based_barcode_printing_sys\\mdi.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{38470DFF-25BD-412F-8DA0-21B426D6914C}|ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys.vbproj|solutionrelative:orient_peso_based_barcode_printing_sys\\mdi.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38470DFF-25BD-412F-8DA0-21B426D6914C}|ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys.vbproj|D:\\Project 2023-24\\ORIENT EXPL\\ORIENT EXPL\\ORIENT_PESO_Based_Barcode_Printing_Sys\\orient_peso_based_barcode_printing_sys\\mdi.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{38470DFF-25BD-412F-8DA0-21B426D6914C}|ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys.vbproj|solutionrelative:orient_peso_based_barcode_printing_sys\\mdi.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38470DFF-25BD-412F-8DA0-21B426D6914C}|ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys.vbproj|D:\\Project 2023-24\\ORIENT EXPL\\ORIENT EXPL\\ORIENT_PESO_Based_Barcode_Printing_Sys\\orient_peso_based_barcode_printing_sys\\frmloginform.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{38470DFF-25BD-412F-8DA0-21B426D6914C}|ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys.vbproj|solutionrelative:orient_peso_based_barcode_printing_sys\\frmloginform.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38470DFF-25BD-412F-8DA0-21B426D6914C}|ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys.vbproj|D:\\Project 2023-24\\ORIENT EXPL\\ORIENT EXPL\\ORIENT_PESO_Based_Barcode_Printing_Sys\\orient_peso_based_barcode_printing_sys\\frmloginform.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{38470DFF-25BD-412F-8DA0-21B426D6914C}|ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys.vbproj|solutionrelative:orient_peso_based_barcode_printing_sys\\frmloginform.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38470DFF-25BD-412F-8DA0-21B426D6914C}|ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys.vbproj|d:\\project 2023-24\\orient expl\\orient expl\\orient_peso_based_barcode_printing_sys\\orient_peso_based_barcode_printing_sys\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{38470DFF-25BD-412F-8DA0-21B426D6914C}|ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys.vbproj|solutionrelative:orient_peso_based_barcode_printing_sys\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38470DFF-25BD-412F-8DA0-21B426D6914C}|ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys.vbproj|D:\\Project 2023-24\\ORIENT EXPL\\ORIENT EXPL\\ORIENT_PESO_Based_Barcode_Printing_Sys\\orient_peso_based_barcode_printing_sys\\frmslurryonlineprinting.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{38470DFF-25BD-412F-8DA0-21B426D6914C}|ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys.vbproj|solutionrelative:orient_peso_based_barcode_printing_sys\\frmslurryonlineprinting.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38470DFF-25BD-412F-8DA0-21B426D6914C}|ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys.vbproj|D:\\Project 2023-24\\ORIENT EXPL\\ORIENT EXPL\\ORIENT_PESO_Based_Barcode_Printing_Sys\\orient_peso_based_barcode_printing_sys\\frml1barcodegeneration.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{38470DFF-25BD-412F-8DA0-21B426D6914C}|ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys.vbproj|solutionrelative:orient_peso_based_barcode_printing_sys\\frml1barcodegeneration.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38470DFF-25BD-412F-8DA0-21B426D6914C}|ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys.vbproj|D:\\Project 2023-24\\ORIENT EXPL\\ORIENT EXPL\\ORIENT_PESO_Based_Barcode_Printing_Sys\\orient_peso_based_barcode_printing_sys\\frml1barcodegeneration.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{38470DFF-25BD-412F-8DA0-21B426D6914C}|ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys.vbproj|solutionrelative:orient_peso_based_barcode_printing_sys\\frml1barcodegeneration.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38470DFF-25BD-412F-8DA0-21B426D6914C}|ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys.vbproj|D:\\Project 2023-24\\ORIENT EXPL\\ORIENT EXPL\\ORIENT_PESO_Based_Barcode_Printing_Sys\\orient_peso_based_barcode_printing_sys\\frmimportutility.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{38470DFF-25BD-412F-8DA0-21B426D6914C}|ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys.vbproj|solutionrelative:orient_peso_based_barcode_printing_sys\\frmimportutility.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38470DFF-25BD-412F-8DA0-21B426D6914C}|ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys.vbproj|D:\\Project 2023-24\\ORIENT EXPL\\ORIENT EXPL\\ORIENT_PESO_Based_Barcode_Printing_Sys\\orient_peso_based_barcode_printing_sys\\frmimportutility.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{38470DFF-25BD-412F-8DA0-21B426D6914C}|ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys.vbproj|solutionrelative:orient_peso_based_barcode_printing_sys\\frmimportutility.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38470DFF-25BD-412F-8DA0-21B426D6914C}|ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys.vbproj|D:\\Project 2023-24\\ORIENT EXPL\\ORIENT EXPL\\ORIENT_PESO_Based_Barcode_Printing_Sys\\orient_peso_based_barcode_printing_sys\\frmsync_server.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{38470DFF-25BD-412F-8DA0-21B426D6914C}|ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys.vbproj|solutionrelative:orient_peso_based_barcode_printing_sys\\frmsync_server.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38470DFF-25BD-412F-8DA0-21B426D6914C}|ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys.vbproj|D:\\Project 2023-24\\ORIENT EXPL\\ORIENT EXPL\\ORIENT_PESO_Based_Barcode_Printing_Sys\\orient_peso_based_barcode_printing_sys\\frmsynctoserver.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{38470DFF-25BD-412F-8DA0-21B426D6914C}|ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys.vbproj|solutionrelative:orient_peso_based_barcode_printing_sys\\frmsynctoserver.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38470DFF-25BD-412F-8DA0-21B426D6914C}|ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys.vbproj|D:\\Project 2023-24\\ORIENT EXPL\\ORIENT EXPL\\ORIENT_PESO_Based_Barcode_Printing_Sys\\orient_peso_based_barcode_printing_sys\\frmdownload_dispatchdata.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{38470DFF-25BD-412F-8DA0-21B426D6914C}|ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys.vbproj|solutionrelative:orient_peso_based_barcode_printing_sys\\frmdownload_dispatchdata.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38470DFF-25BD-412F-8DA0-21B426D6914C}|ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys.vbproj|D:\\Project 2023-24\\ORIENT EXPL\\ORIENT EXPL\\ORIENT_PESO_Based_Barcode_Printing_Sys\\orient_peso_based_barcode_printing_sys\\frmdownload_dispatchdata.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{38470DFF-25BD-412F-8DA0-21B426D6914C}|ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys.vbproj|solutionrelative:orient_peso_based_barcode_printing_sys\\frmdownload_dispatchdata.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38470DFF-25BD-412F-8DA0-21B426D6914C}|ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys.vbproj|D:\\Project 2023-24\\ORIENT EXPL\\ORIENT EXPL\\ORIENT_PESO_Based_Barcode_Printing_Sys\\orient_peso_based_barcode_printing_sys\\frmsynctoserver.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{38470DFF-25BD-412F-8DA0-21B426D6914C}|ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys.vbproj|solutionrelative:orient_peso_based_barcode_printing_sys\\frmsynctoserver.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38470DFF-25BD-412F-8DA0-21B426D6914C}|ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys.vbproj|D:\\Project 2023-24\\ORIENT EXPL\\ORIENT EXPL\\ORIENT_PESO_Based_Barcode_Printing_Sys\\orient_peso_based_barcode_printing_sys\\frmupload_client.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{38470DFF-25BD-412F-8DA0-21B426D6914C}|ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys.vbproj|solutionrelative:orient_peso_based_barcode_printing_sys\\frmupload_client.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38470DFF-25BD-412F-8DA0-21B426D6914C}|ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys.vbproj|D:\\Project 2023-24\\ORIENT EXPL\\ORIENT EXPL\\ORIENT_PESO_Based_Barcode_Printing_Sys\\orient_peso_based_barcode_printing_sys\\frmupload_client.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{38470DFF-25BD-412F-8DA0-21B426D6914C}|ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys.vbproj|solutionrelative:orient_peso_based_barcode_printing_sys\\frmupload_client.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38470DFF-25BD-412F-8DA0-21B426D6914C}|ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys.vbproj|D:\\Project 2023-24\\ORIENT EXPL\\ORIENT EXPL\\ORIENT_PESO_Based_Barcode_Printing_Sys\\orient_peso_based_barcode_printing_sys\\frmmachinecodemaster.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{38470DFF-25BD-412F-8DA0-21B426D6914C}|ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys.vbproj|solutionrelative:orient_peso_based_barcode_printing_sys\\frmmachinecodemaster.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38470DFF-25BD-412F-8DA0-21B426D6914C}|ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys.vbproj|D:\\Project 2023-24\\ORIENT EXPL\\ORIENT EXPL\\ORIENT_PESO_Based_Barcode_Printing_Sys\\orient_peso_based_barcode_printing_sys\\frmserver_download.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{38470DFF-25BD-412F-8DA0-21B426D6914C}|ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys.vbproj|solutionrelative:orient_peso_based_barcode_printing_sys\\frmserver_download.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38470DFF-25BD-412F-8DA0-21B426D6914C}|ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys.vbproj|D:\\Project 2023-24\\ORIENT EXPL\\ORIENT EXPL\\ORIENT_PESO_Based_Barcode_Printing_Sys\\orient_peso_based_barcode_printing_sys\\frmserver_download.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{38470DFF-25BD-412F-8DA0-21B426D6914C}|ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys.vbproj|solutionrelative:orient_peso_based_barcode_printing_sys\\frmserver_download.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38470DFF-25BD-412F-8DA0-21B426D6914C}|ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys.vbproj|D:\\Project 2023-24\\ORIENT EXPL\\ORIENT EXPL\\ORIENT_PESO_Based_Barcode_Printing_Sys\\orient_peso_based_barcode_printing_sys\\frmemuonlineprinting.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{38470DFF-25BD-412F-8DA0-21B426D6914C}|ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys.vbproj|solutionrelative:orient_peso_based_barcode_printing_sys\\frmemuonlineprinting.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmL2BarcodeGeneration.vb",
+              "DocumentMoniker": "D:\\Project 2023-24\\ORIENT EXPL\\ORIENT EXPL\\ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys\\frmL2BarcodeGeneration.vb",
+              "RelativeDocumentMoniker": "ORIENT_PESO_Based_Barcode_Printing_Sys\\frmL2BarcodeGeneration.vb",
+              "ToolTip": "D:\\Project 2023-24\\ORIENT EXPL\\ORIENT EXPL\\ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys\\frmL2BarcodeGeneration.vb",
+              "RelativeToolTip": "ORIENT_PESO_Based_Barcode_Printing_Sys\\frmL2BarcodeGeneration.vb",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-06-05T07:58:53.579Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "frmLoginForm.vb [Design]",
+              "DocumentMoniker": "D:\\Project 2023-24\\ORIENT EXPL\\ORIENT EXPL\\ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys\\frmLoginForm.vb",
+              "RelativeDocumentMoniker": "ORIENT_PESO_Based_Barcode_Printing_Sys\\frmLoginForm.vb",
+              "ToolTip": "D:\\Project 2023-24\\ORIENT EXPL\\ORIENT EXPL\\ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys\\frmLoginForm.vb [Design]",
+              "RelativeToolTip": "ORIENT_PESO_Based_Barcode_Printing_Sys\\frmLoginForm.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-03-18T05:15:20.592Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "frmSlurryOnlinePrinting.vb [Design]",
+              "DocumentMoniker": "D:\\Project 2023-24\\ORIENT EXPL\\ORIENT EXPL\\ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys\\frmSlurryOnlinePrinting.vb",
+              "RelativeDocumentMoniker": "ORIENT_PESO_Based_Barcode_Printing_Sys\\frmSlurryOnlinePrinting.vb",
+              "ToolTip": "D:\\Project 2023-24\\ORIENT EXPL\\ORIENT EXPL\\ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys\\frmSlurryOnlinePrinting.vb [Design]",
+              "RelativeToolTip": "ORIENT_PESO_Based_Barcode_Printing_Sys\\frmSlurryOnlinePrinting.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-08-17T07:09:02.825Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmSlurryOnlinePrinting.vb",
+              "DocumentMoniker": "D:\\Project 2023-24\\ORIENT EXPL\\ORIENT EXPL\\ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys\\frmSlurryOnlinePrinting.vb",
+              "RelativeDocumentMoniker": "ORIENT_PESO_Based_Barcode_Printing_Sys\\frmSlurryOnlinePrinting.vb",
+              "ToolTip": "D:\\Project 2023-24\\ORIENT EXPL\\ORIENT EXPL\\ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys\\frmSlurryOnlinePrinting.vb",
+              "RelativeToolTip": "ORIENT_PESO_Based_Barcode_Printing_Sys\\frmSlurryOnlinePrinting.vb",
+              "ViewState": "AQIAAKYAAAAAAAAAAIAwwLUAAAAQAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-08-17T07:09:20.996Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "app.config",
+              "DocumentMoniker": "D:\\Project 2023-24\\ORIENT EXPL\\ORIENT EXPL\\ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys\\app.config",
+              "RelativeDocumentMoniker": "ORIENT_PESO_Based_Barcode_Printing_Sys\\app.config",
+              "ToolTip": "D:\\Project 2023-24\\ORIENT EXPL\\ORIENT EXPL\\ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys\\app.config",
+              "RelativeToolTip": "ORIENT_PESO_Based_Barcode_Printing_Sys\\app.config",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABMAAAAxAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2023-09-29T09:12:27.575Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MDI.vb [Design]",
+              "DocumentMoniker": "D:\\Project 2023-24\\ORIENT EXPL\\ORIENT EXPL\\ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys\\MDI.vb",
+              "RelativeDocumentMoniker": "ORIENT_PESO_Based_Barcode_Printing_Sys\\MDI.vb",
+              "ToolTip": "D:\\Project 2023-24\\ORIENT EXPL\\ORIENT EXPL\\ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys\\MDI.vb [Design]",
+              "RelativeToolTip": "ORIENT_PESO_Based_Barcode_Printing_Sys\\MDI.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-03-18T05:09:17.352Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmEmuOnlinePrinting.vb",
+              "DocumentMoniker": "D:\\Project 2023-24\\ORIENT EXPL\\ORIENT EXPL\\ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys\\frmEmuOnlinePrinting.vb",
+              "RelativeDocumentMoniker": "ORIENT_PESO_Based_Barcode_Printing_Sys\\frmEmuOnlinePrinting.vb",
+              "ToolTip": "D:\\Project 2023-24\\ORIENT EXPL\\ORIENT EXPL\\ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys\\frmEmuOnlinePrinting.vb",
+              "RelativeToolTip": "ORIENT_PESO_Based_Barcode_Printing_Sys\\frmEmuOnlinePrinting.vb",
+              "ViewState": "AQIAAJIAAAAAAAAAAAApwKAAAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-01-20T15:41:28.91Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "FrmServer_Download.vb",
+              "DocumentMoniker": "D:\\Project 2023-24\\ORIENT EXPL\\ORIENT EXPL\\ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys\\FrmServer_Download.vb",
+              "RelativeDocumentMoniker": "ORIENT_PESO_Based_Barcode_Printing_Sys\\FrmServer_Download.vb",
+              "ToolTip": "D:\\Project 2023-24\\ORIENT EXPL\\ORIENT EXPL\\ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys\\FrmServer_Download.vb",
+              "RelativeToolTip": "ORIENT_PESO_Based_Barcode_Printing_Sys\\FrmServer_Download.vb",
+              "ViewState": "AQIAABgAAAAAAAAAAAAAABgAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-10-08T11:34:02.596Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MDI.vb",
+              "DocumentMoniker": "D:\\Project 2023-24\\ORIENT EXPL\\ORIENT EXPL\\ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys\\MDI.vb",
+              "RelativeDocumentMoniker": "ORIENT_PESO_Based_Barcode_Printing_Sys\\MDI.vb",
+              "ToolTip": "D:\\Project 2023-24\\ORIENT EXPL\\ORIENT EXPL\\ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys\\MDI.vb",
+              "RelativeToolTip": "ORIENT_PESO_Based_Barcode_Printing_Sys\\MDI.vb",
+              "ViewState": "AQIAAHoBAAAAAAAAAAAewIIBAAAUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-03-18T05:11:11.6Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "frmLoginForm.vb",
+              "DocumentMoniker": "D:\\Project 2023-24\\ORIENT EXPL\\ORIENT EXPL\\ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys\\frmLoginForm.vb",
+              "RelativeDocumentMoniker": "ORIENT_PESO_Based_Barcode_Printing_Sys\\frmLoginForm.vb",
+              "ToolTip": "D:\\Project 2023-24\\ORIENT EXPL\\ORIENT EXPL\\ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys\\frmLoginForm.vb",
+              "RelativeToolTip": "ORIENT_PESO_Based_Barcode_Printing_Sys\\frmLoginForm.vb",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAAAYAAAA/AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-03-18T05:15:22.302Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "frmMachineCodeMaster.vb [Design]",
+              "DocumentMoniker": "D:\\Project 2023-24\\ORIENT EXPL\\ORIENT EXPL\\ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys\\frmMachineCodeMaster.vb",
+              "RelativeDocumentMoniker": "ORIENT_PESO_Based_Barcode_Printing_Sys\\frmMachineCodeMaster.vb",
+              "ToolTip": "D:\\Project 2023-24\\ORIENT EXPL\\ORIENT EXPL\\ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys\\frmMachineCodeMaster.vb [Design]",
+              "RelativeToolTip": "ORIENT_PESO_Based_Barcode_Printing_Sys\\frmMachineCodeMaster.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-10-08T11:54:10.076Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "frmL1BarcodeGeneration.vb",
+              "DocumentMoniker": "D:\\Project 2023-24\\ORIENT EXPL\\ORIENT EXPL\\ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys\\frmL1BarcodeGeneration.vb",
+              "RelativeDocumentMoniker": "ORIENT_PESO_Based_Barcode_Printing_Sys\\frmL1BarcodeGeneration.vb",
+              "ToolTip": "D:\\Project 2023-24\\ORIENT EXPL\\ORIENT EXPL\\ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys\\frmL1BarcodeGeneration.vb",
+              "RelativeToolTip": "ORIENT_PESO_Based_Barcode_Printing_Sys\\frmL1BarcodeGeneration.vb",
+              "ViewState": "AQIAAO0BAAAAAAAAAAAuwAgCAAAXAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-02-17T06:04:26.304Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "frmSync_Server.vb [Design]",
+              "DocumentMoniker": "D:\\Project 2023-24\\ORIENT EXPL\\ORIENT EXPL\\ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys\\frmSync_Server.vb",
+              "RelativeDocumentMoniker": "ORIENT_PESO_Based_Barcode_Printing_Sys\\frmSync_Server.vb",
+              "ToolTip": "D:\\Project 2023-24\\ORIENT EXPL\\ORIENT EXPL\\ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys\\frmSync_Server.vb [Design]",
+              "RelativeToolTip": "ORIENT_PESO_Based_Barcode_Printing_Sys\\frmSync_Server.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-10-10T11:36:57.446Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "frmL1BarcodeGeneration.vb [Design]",
+              "DocumentMoniker": "D:\\Project 2023-24\\ORIENT EXPL\\ORIENT EXPL\\ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys\\frmL1BarcodeGeneration.vb",
+              "RelativeDocumentMoniker": "ORIENT_PESO_Based_Barcode_Printing_Sys\\frmL1BarcodeGeneration.vb",
+              "ToolTip": "D:\\Project 2023-24\\ORIENT EXPL\\ORIENT EXPL\\ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys\\frmL1BarcodeGeneration.vb [Design]",
+              "RelativeToolTip": "ORIENT_PESO_Based_Barcode_Printing_Sys\\frmL1BarcodeGeneration.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-02-17T06:04:19.274Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "frmImportUtility.vb [Design]",
+              "DocumentMoniker": "D:\\Project 2023-24\\ORIENT EXPL\\ORIENT EXPL\\ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys\\frmImportUtility.vb",
+              "RelativeDocumentMoniker": "ORIENT_PESO_Based_Barcode_Printing_Sys\\frmImportUtility.vb",
+              "ToolTip": "D:\\Project 2023-24\\ORIENT EXPL\\ORIENT EXPL\\ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys\\frmImportUtility.vb [Design]",
+              "RelativeToolTip": "ORIENT_PESO_Based_Barcode_Printing_Sys\\frmImportUtility.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-06-20T16:49:27.127Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "frmImportUtility.vb",
+              "DocumentMoniker": "D:\\Project 2023-24\\ORIENT EXPL\\ORIENT EXPL\\ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys\\frmImportUtility.vb",
+              "RelativeDocumentMoniker": "ORIENT_PESO_Based_Barcode_Printing_Sys\\frmImportUtility.vb",
+              "ToolTip": "D:\\Project 2023-24\\ORIENT EXPL\\ORIENT EXPL\\ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys\\frmImportUtility.vb",
+              "RelativeToolTip": "ORIENT_PESO_Based_Barcode_Printing_Sys\\frmImportUtility.vb",
+              "ViewState": "AQIAAC4AAAAAAAAAAAAgwDUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-06-20T16:49:29.13Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "frmDownload_DispatchData.vb [Design]",
+              "DocumentMoniker": "D:\\Project 2023-24\\ORIENT EXPL\\ORIENT EXPL\\ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys\\frmDownload_DispatchData.vb",
+              "RelativeDocumentMoniker": "ORIENT_PESO_Based_Barcode_Printing_Sys\\frmDownload_DispatchData.vb",
+              "ToolTip": "D:\\Project 2023-24\\ORIENT EXPL\\ORIENT EXPL\\ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys\\frmDownload_DispatchData.vb [Design]",
+              "RelativeToolTip": "ORIENT_PESO_Based_Barcode_Printing_Sys\\frmDownload_DispatchData.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-10-28T10:47:09.005Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "frmDownload_DispatchData.vb",
+              "DocumentMoniker": "D:\\Project 2023-24\\ORIENT EXPL\\ORIENT EXPL\\ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys\\frmDownload_DispatchData.vb",
+              "RelativeDocumentMoniker": "ORIENT_PESO_Based_Barcode_Printing_Sys\\frmDownload_DispatchData.vb",
+              "ToolTip": "D:\\Project 2023-24\\ORIENT EXPL\\ORIENT EXPL\\ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys\\frmDownload_DispatchData.vb",
+              "RelativeToolTip": "ORIENT_PESO_Based_Barcode_Printing_Sys\\frmDownload_DispatchData.vb",
+              "ViewState": "AQIAABcAAAAAAAAAAAAAACAAAABWAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-10-28T10:47:13.271Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "FrmServer_Download.vb [Design]",
+              "DocumentMoniker": "D:\\Project 2023-24\\ORIENT EXPL\\ORIENT EXPL\\ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys\\FrmServer_Download.vb",
+              "RelativeDocumentMoniker": "ORIENT_PESO_Based_Barcode_Printing_Sys\\FrmServer_Download.vb",
+              "ToolTip": "D:\\Project 2023-24\\ORIENT EXPL\\ORIENT EXPL\\ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys\\FrmServer_Download.vb [Design]",
+              "RelativeToolTip": "ORIENT_PESO_Based_Barcode_Printing_Sys\\FrmServer_Download.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-10-08T11:33:59.968Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "frmupload_client.vb",
+              "DocumentMoniker": "D:\\Project 2023-24\\ORIENT EXPL\\ORIENT EXPL\\ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys\\frmupload_client.vb",
+              "RelativeDocumentMoniker": "ORIENT_PESO_Based_Barcode_Printing_Sys\\frmupload_client.vb",
+              "ToolTip": "D:\\Project 2023-24\\ORIENT EXPL\\ORIENT EXPL\\ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys\\frmupload_client.vb",
+              "RelativeToolTip": "ORIENT_PESO_Based_Barcode_Printing_Sys\\frmupload_client.vb",
+              "ViewState": "AQIAAD4AAAAAAAAAAAAwwFkAAAAYAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-10-08T11:30:35.681Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "frmupload_client.vb [Design]",
+              "DocumentMoniker": "D:\\Project 2023-24\\ORIENT EXPL\\ORIENT EXPL\\ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys\\frmupload_client.vb",
+              "RelativeDocumentMoniker": "ORIENT_PESO_Based_Barcode_Printing_Sys\\frmupload_client.vb",
+              "ToolTip": "D:\\Project 2023-24\\ORIENT EXPL\\ORIENT EXPL\\ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys\\frmupload_client.vb [Design]",
+              "RelativeToolTip": "ORIENT_PESO_Based_Barcode_Printing_Sys\\frmupload_client.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-10-08T11:30:33.753Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "FrmSyncToServer.vb",
+              "DocumentMoniker": "D:\\Project 2023-24\\ORIENT EXPL\\ORIENT EXPL\\ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys\\FrmSyncToServer.vb",
+              "RelativeDocumentMoniker": "ORIENT_PESO_Based_Barcode_Printing_Sys\\FrmSyncToServer.vb",
+              "ToolTip": "D:\\Project 2023-24\\ORIENT EXPL\\ORIENT EXPL\\ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys\\FrmSyncToServer.vb",
+              "RelativeToolTip": "ORIENT_PESO_Based_Barcode_Printing_Sys\\FrmSyncToServer.vb",
+              "ViewState": "AQIAAC4AAAAAAAAAAAAswDYAAAAgAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-03-18T05:11:19.283Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "FrmSyncToServer.vb [Design]",
+              "DocumentMoniker": "D:\\Project 2023-24\\ORIENT EXPL\\ORIENT EXPL\\ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys\\FrmSyncToServer.vb",
+              "RelativeDocumentMoniker": "ORIENT_PESO_Based_Barcode_Printing_Sys\\FrmSyncToServer.vb",
+              "ToolTip": "D:\\Project 2023-24\\ORIENT EXPL\\ORIENT EXPL\\ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys\\FrmSyncToServer.vb [Design]",
+              "RelativeToolTip": "ORIENT_PESO_Based_Barcode_Printing_Sys\\FrmSyncToServer.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-03-18T05:11:17.434Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "frmEmuOnlinePrinting.vb [Design]",
+              "DocumentMoniker": "D:\\Project 2023-24\\ORIENT EXPL\\ORIENT EXPL\\ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys\\frmEmuOnlinePrinting.vb",
+              "RelativeDocumentMoniker": "ORIENT_PESO_Based_Barcode_Printing_Sys\\frmEmuOnlinePrinting.vb",
+              "ToolTip": "D:\\Project 2023-24\\ORIENT EXPL\\ORIENT EXPL\\ORIENT_PESO_Based_Barcode_Printing_Sys\\ORIENT_PESO_Based_Barcode_Printing_Sys\\frmEmuOnlinePrinting.vb [Design]",
+              "RelativeToolTip": "ORIENT_PESO_Based_Barcode_Printing_Sys\\frmEmuOnlinePrinting.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-01-20T15:41:24.105Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
